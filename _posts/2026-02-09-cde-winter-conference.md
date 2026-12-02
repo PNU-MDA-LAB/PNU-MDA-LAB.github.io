@@ -2,7 +2,7 @@
 layout: post
 title: "2026 한국CDE학회 동계학술대회 참가"
 date: 2026-02-09
-author: "MDA Lab"
+author: "뢰건명"
 image: /assets/images/posts/2026-02-09-cde-conference-2.webp
 ---
 

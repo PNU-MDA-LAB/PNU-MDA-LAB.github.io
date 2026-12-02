@@ -2,7 +2,7 @@
 layout: post
 title: "The 51st International Conference on Computers and Industrial Engineering (CIE51) 참가"
 date: 2024-12-09
-author: "MDA Lab"
+author: "뢰건명"
 image: /assets/images/posts/2024-12-09-cie51-conference-1.webp
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "2024 대한산업공학회 춘계공동학술대회 참가"
 date: 2024-05-02
-author: "MDA Lab"
+author: "뢰건명"
 image: /assets/images/posts/2024-05-02-kiie-conference-1.webp
 ---
 

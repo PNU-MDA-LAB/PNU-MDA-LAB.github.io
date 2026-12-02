@@ -2,7 +2,7 @@
 layout: post
 title: "MDA Lab 홈페이지 리뉴얼"
 date: 2026-02-02
-author: "MDA Lab"
+author: "뢰건명"
 image: /assets/images/news1.webp
 ---
 

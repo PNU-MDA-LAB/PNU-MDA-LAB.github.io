@@ -2,7 +2,7 @@
 layout: post
 title: "Asia Pacific Industrial Engineering & Management Systems Conference 2024 참가"
 date: 2024-11-11
-author: "MDA Lab"
+author: "뢰건명"
 image: /assets/images/posts/2024-11-11-apiems-conference-1.webp
 ---
 

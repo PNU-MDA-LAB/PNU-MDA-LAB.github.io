@@ -2,7 +2,7 @@
 layout: post
 title: "APIEMS 2025 & SMILE 2025 참가 및 Excellent Paper Award 수상"
 date: 2025-11-07
-author: "MDA Lab"
+author: "뢰건명"
 image: /assets/images/posts/2025-11-07-apiems-smile-conference-1.webp
 ---
 
