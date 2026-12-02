@@ -6,7 +6,18 @@
   badge: "KCI"
   tags: ["Smart Logistics", "Supply Chain Management"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://scholar.pusan.ac.kr/publications/163920"
+  description: ""
+
+- title: "Smart Logistics Technology Utilization as a Mediator between Innovation, Supply Chain Capability, and Firm Performance"
+  authors: "Young-Tae Park, Kwangyeol Ryu, and Yeonsung Cho*"
+  journal: "Korea International Commerce Review"
+  volume: "41(1), 155-175"
+  date: "March 2026"
+  badge: "KCI"
+  tags: ["Smart Logistics", "Supply Chain Management"]
+  project_link: ""
+  paper_link: "https://scholar.pusan.ac.kr/publications/160403"
   description: ""
 
 - title: "A Constraint Programming-based Approach for Personalized Course Timetabling Optimization"
@@ -51,6 +62,17 @@
   tags: ["AI", "Cold-chain", "Energy"]
   project_link: ""
   paper_link: "https://doi.org/10.18104/kaic.2022.37.2.173"
+  description: ""
+
+- title: "A Study on the Main Contents of the Smart Logistics Center Certification Process Regulations in the 4.0i era"
+  authors: "Young-Tae Park, Kwangyeol Ryu, and Dong-Yoon Kim*"
+  journal: "Journal of International Trade and Insurance"
+  volume: "22(6), 41-50"
+  date: "December 2021"
+  badge: "KCI"
+  tags: ["Smart Logistics", "Certification"]
+  project_link: ""
+  paper_link: "https://www.earticle.net/Article/A407056"
   description: ""
   
 - title: "AI-based Analysis and Prediction of Cold-chain Products Environment"

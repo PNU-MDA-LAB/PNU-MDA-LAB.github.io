@@ -34,7 +34,7 @@
   editors: "Thürer, M., Riedel, R., von Cieminski, G., Romero, D. (eds)"
   tags: ["Ontology", "Cobot", "Human-robot Collaboration", "Assembly"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.1007/978-3-031-65894-5_18"
   award: ""
 
 - title: "Development of Deep Reinforcement Learning Methodology for Co-bot Motion Learning"
@@ -47,7 +47,7 @@
   editors: "Silva, F.J.G., Ferreira, L.P., Sá, J.C., Pereira, M.T., Pinto, C.M.A. (eds)"
   tags: ["Deep Reinforcement Learning", "Cobot", "Motion Learning"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.1007/978-3-031-38165-2_58"
   award: ""
 
 - title: "Conceptual Ontology-based Context Representation for Human and Two Heterogeneous Cobots Collaborative Mold Assembly"
@@ -60,7 +60,7 @@
   editors: "Silva, F.J.G., Ferreira, L.P., Sá, J.C., Pereira, M.T., Pinto, C.M.A. (eds)"
   tags: ["Ontology", "Context Representation", "Cobot", "Mold Assembly"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.1007/978-3-031-38165-2_62"
   award: ""
 
 - title: "Agent-based Manufacturing System Innovation: Fractal Approaches"
@@ -86,5 +86,5 @@
   editors: "Gupta, Jatinder N. D. and Sharma, Sushil K. (eds)"
   tags: ["Fractal", "Intelligent Enterprise", "Knowledge Management"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.4018/978-1-59140-162-9.ch015"
   award: ""

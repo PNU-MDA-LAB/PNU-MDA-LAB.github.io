@@ -1,12 +1,12 @@
 - title: "ENHANCING EFFICIENCY AND SUSTAINABILITY IN COLD CHAIN LOGISTICS"
-  authors: "Chang Seong Ko (Kyungsung University), Kwangyeol Ryu (Pusan National University), and Gyu Sung Cho (Tongmyong University)"
+  authors: "Chang Seong Ko, Kwangyeol Ryu, Gyu Sung Cho, and Young Tae Park*"
   journal: "ICIC Express Letters, Part B, Applications"
   volume: "17(6)"
   date: "June 2026"
   badge: "Scopus"
   tags: ["Cold-chain", "Sustainability"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.24507/icicelb.17.06.589"
   description: ""
 
 - title: "Multi-Objective Modeling for Resilient and Risk-Aware Design of Perishable Logistics Considering Uncertainty"
@@ -17,7 +17,7 @@
   badge: "Scopus"
   tags: ["Optimization", "Uncertainty"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.24507/icicel.20.12.1351"
   description: ""
   
 - title: "INTRODUCING SMART HUMAN-ROBOT COLLABORATION WITH HETEROGENEOUS COBOTS FOR ASSEMBLY OPERATIONS"
@@ -85,7 +85,7 @@
   badge: "Scopus"
   tags: ["Semantic Network", "HRC"]
   project_link: "/projects/s-hrc/"
-  paper_link: ""
+  paper_link: "https://doi.org/10.24507/icicelb.14.01.89"
   description: ""
   
 - title: "Convolution Neural Network based Prediction of a Quality Indicator in Mixing Processes of Rubber Products"
@@ -96,7 +96,7 @@
   badge: "Scopus"
   tags: ["CNN", "Quality Prediction"]
   project_link: ""
-  paper_link: ""
+  paper_link: "https://doi.org/10.24507/icicelb.14.01.99"
   description: ""
   
 - title: "Application Framework of Collaborative Robot to Mold Assembly Processes"
