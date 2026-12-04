@@ -1,8 +1,9 @@
-- title: A Decoupled Framework for Recognizing Process Stages and Progress in Human-centric Assembly and Disassembly
+﻿- title: A Decoupled Framework for Recognizing Process Stages and Progress in Human-centric Assembly and Disassembly
   authors: Gwonryul Ko, Lei Jianming, Kwangyeol Ryu
   journal: The 2026 KIIE Joint Spring Conference
   volume: Hico, Gyeonju, Korea, June. 4 – June. 5
   date: Jun 2026
+  sort_date: "2026-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -12,6 +13,7 @@
   journal: The 2026 KIIE Joint Spring Conference
   volume: Hico, Gyeonju, Korea, June. 4 – June. 5
   date: Jun 2026
+  sort_date: "2026-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -21,6 +23,7 @@
   journal: The 2026 KIIE Joint Spring Conference
   volume: Hico, Gyeonju, Korea, June. 4 – June. 5
   date: Jun 2026
+  sort_date: "2026-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -30,6 +33,7 @@
   journal: The 2026 KIIE Joint Spring Conference
   volume: Hico, Gyeonju, Korea, June. 4 – June. 5
   date: Jun 2026
+  sort_date: "2026-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -39,6 +43,7 @@
   journal: Korea Academy of International Commerce Conference
   volume: BPEX, Busan, Korea, Apr. 24
   date: Apr 2026
+  sort_date: "2026-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -48,6 +53,7 @@
   journal: Society for Computational Design and Engineering 2026 Winter Conference
   volume: MONA YONG PYONG RESORT, Pyeongchang, Korea, Feb. 09 – Feb. 12
   date: Feb 2026
+  sort_date: "2026-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -57,6 +63,7 @@
   journal: Society for Computational Design and Engineering 2026 Winter Conference
   volume: MONA YONG PYONG RESORT, Pyeongchang, Korea, Feb. 09 – Feb. 12
   date: Feb 2026
+  sort_date: "2026-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -66,6 +73,7 @@
   journal: Society for Computational Design and Engineering 2026 Winter Conference
   volume: MONA YONG PYONG RESORT, Pyeongchang, Korea, Feb. 09 – Feb. 12
   date: Feb 2026
+  sort_date: "2026-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -75,6 +83,7 @@
   journal: Society for Computational Design and Engineering 2026 Winter Conference
   volume: MONA YONG PYONG RESORT, Pyeongchang, Korea, Feb. 09 – Feb. 12
   date: Feb 2026
+  sort_date: "2026-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -84,6 +93,7 @@
   journal: Korea Trade Research Association
   volume: PARK HYATT, Busan, Korea, Oct. 17
   date: Oct 2025
+  sort_date: "2025-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -93,6 +103,7 @@
   journal: Korea Trade Research Association
   volume: BEXCO, Busan, Korea, June. 27 - June. 28
   date: Jun 2025
+  sort_date: "2025-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -102,6 +113,7 @@
   journal: The 2025 KIIE Joint Spring Conference
   volume: Jeju Beach Hotel & Resort, Jeju, Korea, June. 18 – June. 21
   date: Jun 2025
+  sort_date: "2025-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -111,6 +123,7 @@
   journal: The 2025 KIIE Joint Spring Conference
   volume: Jeju Beach Hotel & Resort, Jeju, Korea, June. 18 – June. 21
   date: Jun 2025
+  sort_date: "2025-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -120,6 +133,7 @@
   journal: Korea Trade Research Association
   volume: Trade Tower, Seoul, Korea, April. 18
   date: Apr 2025
+  sort_date: "2025-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -129,6 +143,7 @@
   journal: Society for Computational Design and Engineering 2025 Winter Conference
   volume: MONA YONG PYONG RESORT, Pyeongchang, Korea, Feb. 19 – Feb. 22
   date: Feb 2025
+  sort_date: "2025-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -138,6 +153,7 @@
   journal: Society for Computational Design and Engineering 2025 Winter Conference
   volume: MONA YONG PYONG RESORT, Pyeongchang, Korea, Feb. 19 – Feb. 22
   date: Feb 2025
+  sort_date: "2025-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -147,6 +163,7 @@
   journal: Korea Academy of International Commerce
   volume: Inc. National Pukyong National University, Busan, Korea, Feb. 14
   date: Feb 2025
+  sort_date: "2025-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -156,6 +173,7 @@
   journal: The 2024 KIIE Fall Conference
   volume: ST Center, Seoul, Korea, Oct. 24 – Oct. 25, 615-622
   date: Oct 2024
+  sort_date: "2024-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -165,6 +183,7 @@
   journal: The 2024 KIIE Fall Conference
   volume: ST Center, Seoul, Korea, Oct. 24 – Oct. 25, 1072-1079
   date: Oct 2024
+  sort_date: "2024-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -174,6 +193,7 @@
   journal: The 2024 KIIE Fall Conference
   volume: ST Center, Seoul, Korea, Oct. 24 – Oct. 25, 1080-1085
   date: Oct 2024
+  sort_date: "2024-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -183,6 +203,7 @@
   journal: The 2024 KIIE Joint Spring Conference
   volume: Expo Convention Center, Yeosu, Korea, May. 02 – May. 03
   date: May 2024
+  sort_date: "2024-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -192,6 +213,7 @@
   journal: The 2024 KIIE Joint Spring Conference
   volume: Expo Convention Center, Yeosu, Korea, May. 02 – May. 03
   date: May 2024
+  sort_date: "2024-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -201,6 +223,7 @@
   journal: The 2024 KIIE Joint Spring Conference
   volume: Expo Convention Center, Yeosu, Korea, May. 02 – May. 03
   date: May 2024
+  sort_date: "2024-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -210,6 +233,7 @@
   journal: Society for Computational Design and Engineering 2024 Winter Conference
   volume: Phoenix Resort, Pyeongchang, Korea, Jan. 29 – Feb. 1
   date: Jan 2024
+  sort_date: "2024-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -219,6 +243,7 @@
   journal: Society for Computational Design and Engineering 2024 Winter Conference
   volume: Phoenix Resort, Pyeongchang, Korea, Jan. 29 – Feb. 1
   date: Jan 2024
+  sort_date: "2024-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -228,6 +253,7 @@
   journal: Society for Computational Design and Engineering 2024 Winter Conference
   volume: Phoenix Resort, Pyeongchang, Korea, Jan. 29 – Feb. 1
   date: Jan 2024
+  sort_date: "2024-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -237,6 +263,7 @@
   journal: Society for Computational Design and Engineering 2024 Winter Conference
   volume: Phoenix Resort, Pyeongchang, Korea, Jan. 29 – Feb. 1
   date: Jan 2024
+  sort_date: "2024-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -246,6 +273,7 @@
   journal: 2023 Winter Conference of Society for Computational Design and Engineering
   volume: Phoenix Hotel & Resorts, Pyeongchang, Korea, Feb. 08 - Feb. 11
   date: Feb. 2023
+  sort_date: "2023-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -255,6 +283,7 @@
   journal: 2023 Winter Conference of Society for Computational Design and Engineering
   volume: Phoenix Hotel & Resorts, Pyeongchang, Korea, Feb. 08 - Feb. 11
   date: Feb. 2023
+  sort_date: "2023-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -264,6 +293,7 @@
   journal: 2023 Winter Conference of Society for Computational Design and Engineering
   volume: Phoenix Hotel & Resorts, Pyeongchang, Korea, Feb. 08 - Feb. 11
   date: Feb. 2023
+  sort_date: "2023-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -273,6 +303,7 @@
   journal: The KIIE Fall Conference
   volume: Incheon National Univ., Incheon, Korea, Nov. 04 - Nov. 05. (D. 7.2)
   date: Nov. 2022
+  sort_date: "2022-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -282,6 +313,7 @@
   journal: The KIIE Fall Conference
   volume: Incheon National Univ., Incheon, Korea, Nov. 04 - Nov. 05. (D 4.4)
   date: Nov. 2022
+  sort_date: "2022-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -291,6 +323,7 @@
   journal: The KIIE Fall Conference
   volume: Incheon National Univ., Incheon, Korea, Nov. 04 - Nov. 05. (C. 6.3)
   date: Nov. 2022
+  sort_date: "2022-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -300,6 +333,7 @@
   journal: The KIIE Fall Conference
   volume: Dongguk Univ., Seoul, Korea, Nov. 12
   date: Nov. 2021
+  sort_date: "2021-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -309,6 +343,7 @@
   journal: The KIIE Fall Conference
   volume: Dongguk Univ., Seoul, Korea, Nov. 2. (D3.2)
   date: Nov. 2021
+  sort_date: "2021-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -318,6 +353,7 @@
   journal: The KIIE Fall Conference
   volume: Dongguk Univ., Seoul, Korea, Nov. 2. (C2.2)
   date: Nov. 2021
+  sort_date: "2021-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -327,6 +363,7 @@
   journal: The KSCM Joint Fall Conference
   volume: The Korea Chamber of Commerce & Industry, Seoul, Korea, Nov. 01
   date: Nov. 2021
+  sort_date: "2021-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -336,6 +373,7 @@
   journal: The KIIE Spring Conference
   volume: Jeju International Convention Center, Jeju, Korea, June 2-5. (B9.1)
   date: Jun. 2021
+  sort_date: "2021-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -345,6 +383,7 @@
   journal: The 2021 KIIE Spring Conference
   volume: Jeju International Convention Center, Jeju, Korea, June 2-5. (D4.4)
   date: Jun. 2021
+  sort_date: "2021-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -354,6 +393,7 @@
   journal: The 2021 KIIE Spring Conference
   volume: Jeju International Convention Center, Jeju, Korea, June 2-5. (D4.4)
   date: Jun. 2021
+  sort_date: "2021-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -363,6 +403,7 @@
   journal: The 2021 KIIE Spring Conference
   volume: Jeju International Convention Center, Jeju, Korea, June 2-5. (B9.2)
   date: Jun. 2021
+  sort_date: "2021-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -372,6 +413,7 @@
   journal: The KSCM Spring Conference
   volume: Onsite (The Korea Chamber of Commerce & Industry) and Online, Korea, Mar. 28
   date: Mar. 2021
+  sort_date: "2021-03-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -381,6 +423,7 @@
   journal: The 2020 KSCM Joint Fall Conference
   volume: KCCI, Seoul, Korea, Oct. 29 - 30. (A 1-3)
   date: Oct 2020
+  sort_date: "2020-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -390,6 +433,7 @@
   journal: The 2019 KIIE Fall Conference
   volume: Seoul National Univ., Seoul, Korea, Nov. 08, 386 - 392. (A4.5)
   date: Nov 2019
+  sort_date: "2019-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -399,6 +443,7 @@
   journal: The 2019 KIIE Fall Conference
   volume: Seoul National Univ., Seoul, Korea, Nov. 08, 533 - 538. (A6.5)
   date: Aug 2019
+  sort_date: "2019-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -408,6 +453,7 @@
   journal: The 2019 KIIE Fall Conference
   volume: Seoul National Univ., Seoul, Korea, Nov. 08, 2448 - 2455. (C8.4)
   date: Nov 2019
+  sort_date: "2019-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -417,6 +463,7 @@
   journal: The 2019 KIIE Fall Conference
   volume: Seoul National Univ., Seoul, Korea, Nov. 08, 2498 - 2504. (D1.1)
   date: Nov 2019
+  sort_date: "2019-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -426,6 +473,7 @@
   journal: The 2019 KIIE Fall Conference
   volume: Seoul National Univ., Seoul, Korea, Nov. 08, 3374 - 3402. (P2.4)
   date: Nov 2019
+  sort_date: "2019-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -435,6 +483,7 @@
   journal: The 2019 KIIE Joint Spring Conference
   volume: Kimdaejung Convention Center, Gwangju, Korea, Apr. 10 - 13. (A3.5)
   date: Apr 2019
+  sort_date: "2019-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -444,6 +493,7 @@
   journal: The 2019 KIIE Joint Spring Conference
   volume: Kimdaejung Convention Center, Gwangju, Korea, Apr. 10 - 13. (B6.3)
   date: Apr 2019
+  sort_date: "2019-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -453,6 +503,7 @@
   journal: The 2019 KIIE Joint Spring Conference
   volume: Kimdaejung Convention Center, Gwangju, Korea, Apr. 10 - 13. (B7.4)
   date: Apr 2019
+  sort_date: "2019-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -462,6 +513,7 @@
   journal: The 2019 KIIE Joint Spring Conference
   volume: Kimdaejung Convention Center, Gwangju, Korea, Apr. 10 - 13. (C3.5)
   date: Apr 2019
+  sort_date: "2019-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -471,6 +523,7 @@
   journal: The 2019 KIIE Joint Spring Conference
   volume: Kimdaejung Convention Center, Gwangju, Korea, Apr. 10 - 13. (C7.3)
   date: Apr 2019
+  sort_date: "2019-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -480,6 +533,7 @@
   journal: The 2018 KIIE Fall Conference
   volume: Hanyang Univ., Seoul, Korea, Nov. 09, 1106 - 1111. (B3.2)
   date: Nov 2018
+  sort_date: "2018-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -489,6 +543,7 @@
   journal: The 2018 KIIE Fall Conference
   volume: Hanyang Univ., Seoul, Korea, Nov. 09, 1112 - 1119. (B3.3)
   date: Nov 2018
+  sort_date: "2018-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -498,6 +553,7 @@
   journal: The 2018 KIIE Fall Conference
   volume: Hanyang Univ., Seoul, Korea, Nov. 09, 1816 - 1822. (D1.3)
   date: Nov 2018
+  sort_date: "2018-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -507,6 +563,7 @@
   journal: The 2018 KIIE Fall Conference
   volume: Hanyang Univ., Seoul, Korea, Nov. 09, 2197 - 2202. (D6.3)
   date: Aug 2018
+  sort_date: "2018-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -516,6 +573,7 @@
   journal: The 2018 KIIE Fall Conference
   volume: Hanyang Univ., Seoul, Korea, Nov. 09, 2518 - 2523. (P1.17)
   date: Nov 2018
+  sort_date: "2018-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -525,6 +583,7 @@
   journal: The 2018 KIIE Joint Spring Conference
   volume: Hyundai Hotel, Gyeongju, Korea, Apr. 04 - 07. (A8.2)
   date: Apr 2018
+  sort_date: "2018-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -534,6 +593,7 @@
   journal: The 2018 KIIE Joint Spring Conference
   volume: Hyundai Hotel, Gyeongju, Korea, Apr. 04 - 07. (A9.1)
   date: Apr 2018
+  sort_date: "2018-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -543,6 +603,7 @@
   journal: The 2018 KIIE Joint Spring Conference
   volume: Hyundai Hotel, Gyeongju, Korea, Apr. 04 - 07. (B7.1)
   date: Apr 2018
+  sort_date: "2018-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -552,6 +613,7 @@
   journal: The 2018 KIIE Joint Spring Conference
   volume: Hyundai Hotel, Gyeongju, Korea, Apr. 04 - 07. (B13.3)
   date: Apr 2018
+  sort_date: "2018-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -561,6 +623,7 @@
   journal: 2018 Winter Conference of Society for Computational Design and Engineer
   volume: Welli Hilli Park, Hoengseong, Korea, Jan. 23 - 26
   date: Jan 2018
+  sort_date: "2018-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -570,6 +633,7 @@
   journal: 2018 Winter Conference of Society for Computational Design and Engineer
   volume: Welli Hilli Park, Hoengseong, Korea, Jan. 23 - 26
   date: Jan 2018
+  sort_date: "2018-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -579,6 +643,7 @@
   journal: KSPE 2017 Autumn Conference
   volume: Konjiam Resort, Gwangju, Korea, Dec. 13 - 15. (17AOP034)
   date: Dec 2017
+  sort_date: "2017-12-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -588,6 +653,7 @@
   journal: KSPE 2017 Autumn Conference
   volume: Konjiam Resort, Gwangju, Korea, Dec. 13 - 15, (17AOP036)
   date: Dec 2017
+  sort_date: "2017-12-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -597,6 +663,7 @@
   journal: KSPE 2017 Autumn Conference
   volume: Konjiam Resort, Gwangju, Korea, Dec. 13 - 15, (17AOP037)
   date: Dec 2017
+  sort_date: "2017-12-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -606,6 +673,7 @@
   journal: The 2017 Korea Academic TRIZ Association Spring Conference
   volume: KAIST, Daejeon, Korea, Jun. 28 - 29, 187 - 190. (T2.2)
   date: Jun 2017
+  sort_date: "2017-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -615,6 +683,7 @@
   journal: The 2017 KIIE Joint Spring Conference
   volume: Yeosu Expo Convention Center, Yeosu, Korea, Apr. 26 - 29, 618 - 625. (A7.4)
   date: Apr 2017
+  sort_date: "2017-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -624,6 +693,7 @@
   journal: The 2017 KIIE Joint Spring Conference
   volume: Yeosu Expo Convention Center, Yeosu, Korea, Apr. 26 - 29, 1107 - 1114. (B3.3)
   date: Apr 2017
+  sort_date: "2017-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -633,6 +703,7 @@
   journal: The 2017 KIIE Joint Spring Conference
   volume: Yeosu Expo Convention Center, Yeosu, Korea, Apr. 26 - 29, 3231 - 3236. (D9.4)
   date: Apr 2017
+  sort_date: "2017-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -642,6 +713,7 @@
   journal: The 2017 KIIE Joint Spring Conference
   volume: Yeosu Expo Convention Center, Yeosu, Korea, Apr. 26 - 29, 3649 - 3654. (E3.4)
   date: Apr 2017
+  sort_date: "2017-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -651,6 +723,7 @@
   journal: The 2016 KIIE Fall Conference
   volume: Korea Univ., Seoul, Korea, Nov. 19, 889 - 896. (B5.4)
   date: Nov 2016
+  sort_date: "2016-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -660,6 +733,7 @@
   journal: The 2016 KIIE Fall Conference
   volume: Korea Univ., Seoul, Korea, Nov. 19, 1072 - 1079. (C1.3)
   date: Nov 2016
+  sort_date: "2016-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -669,6 +743,7 @@
   journal: The 2016 KIIE Fall Conference
   volume: Korea Univ., Seoul, Korea, Nov. 19, 1080 - 1086. (C1.4)
   date: Nov 2016
+  sort_date: "2016-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -678,6 +753,7 @@
   journal: The 2016 KIIE Fall Conference
   volume: Korea Univ., Seoul, Korea, Nov. 19, 1087 - 1092. (C1.5)
   date: Nov 2016
+  sort_date: "2016-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -687,6 +763,7 @@
   journal: The 2016 KIIE Fall Conference
   volume: Korea Univ., Seoul, Korea, Nov. 19, 1412 - 1418. (C5.3)
   date: Nov 2016
+  sort_date: "2016-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -696,6 +773,7 @@
   journal: The 2016 KIIE Joint Spring Conference
   volume: International Convention Center Jeju, Jeju, Korea, Apr. 13 - Apr. 16, 1651 - 1658. (C3.2)
   date: Apr 2016
+  sort_date: "2016-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -705,6 +783,7 @@
   journal: The 2016 KIIE Joint Spring Conference
   volume: International Convention Center Jeju, Jeju, Korea, Apr. 13 - Apr. 16, 3036 - 3043. (D3.2)
   date: Apr 2016
+  sort_date: "2016-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -714,6 +793,7 @@
   journal: The 2016 KIIE Joint Spring Conference
   volume: International Convention Center Jeju, Jeju, Korea, Apr. 13 - Apr. 16, 2323 - 2326. (PA 13)
   date: Apr 2016
+  sort_date: "2016-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -723,6 +803,7 @@
   journal: The 2015 KIIE Fall Conference
   volume: Yonsei Univ., Seoul, Korea, Nov. 06 - Nov. 07, 1887 - 1894. (C7.1)
   date: Nov 2015
+  sort_date: "2015-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -732,6 +813,7 @@
   journal: The 2015 KIIE Fall Conference
   volume: Yonsei Univ., Seoul, Korea, Nov. 06 - Nov. 07, 686 - 693. (A2.3)
   date: Nov 2015
+  sort_date: "2015-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -741,6 +823,7 @@
   journal: The 2015 KIIE Fall Conference
   volume: Yonsei Univ., Seoul, Korea, Nov. 06 - Nov. 07, 679 - 685. (A2.2)
   date: Nov 2015
+  sort_date: "2015-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -750,6 +833,7 @@
   journal: The 2015 KIIE Fall Conference
   volume: Yonsei Univ., Seoul, Korea, Nov. 06 - Nov. 07, 2860 - 2865. (P2.7)
   date: Nov 2015
+  sort_date: "2015-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -759,6 +843,7 @@
   journal: The 2015 KIIE/KORMS/ESK/KSIE/KSS Joint Spring Conference
   volume: Ramada Plaza Hotel, Jeju, Korea, Apr. 08 - Apr. 11, 1 - 8. (C2.4)
   date: Apr 2015
+  sort_date: "2015-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -768,6 +853,7 @@
   journal: The 2015 KIIE/KORMS/ESK/KSIE/KSS Joint Spring Conference
   volume: Ramada Plaza Hotel, Jeju, Korea, Apr. 08 - Apr. 11, 1 - 8. (C2.5)
   date: Apr 2015
+  sort_date: "2015-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -777,6 +863,7 @@
   journal: The 2015 KIIE/KORMS/ESK/KSIE/KSS Joint Spring Conference
   volume: Ramada Plaza Hotel, Jeju, Korea, Apr. 08 - Apr. 11, 1 - 8. (A11.5)
   date: Apr 2015
+  sort_date: "2015-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -786,6 +873,7 @@
   journal: The 2014 KIIE Fall Conference
   volume: Kyonggi Univ, Suwon, Korea, Nov. 21 - Nov. 22
   date: Nov 2014
+  sort_date: "2014-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -795,6 +883,7 @@
   journal: The 2014 KSPE Fall Conference
   volume: Changwon Exhibition Convention Center (CECO), Changwon, Korea, Oct. 29 - Oct. 31, 78-79
   date: Oct 2014
+  sort_date: "2014-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -804,6 +893,7 @@
   journal: The 2014 KSPE Fall Conference
   volume: CECO, Changwon, Oct. 29-31, 45-46
   date: Oct 2014
+  sort_date: "2014-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -813,6 +903,7 @@
   journal: The 2014 KSPE Spring Conference
   volume: Ramada Plaza Hotel, Jeju, Korea, May. 14 - May. 16, 113-114
   date: May 2014
+  sort_date: "2014-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -822,6 +913,7 @@
   journal: The 2014 KSPE Spring Conference
   volume: Ramada Plaza Hotel, Jeju, Korea, May. 14 - May. 16, 115-116
   date: May 2014
+  sort_date: "2014-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -831,6 +923,7 @@
   journal: The 2014 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, Korea, May. 14 - May. 16, 111-112
   date: May 2014
+  sort_date: "2014-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -840,6 +933,7 @@
   journal: The 2014 CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Feb. 12 - Feb. 14, 1017 - 1023
   date: Feb 2014
+  sort_date: "2014-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -849,6 +943,7 @@
   journal: The 2014 CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Feb. 12 - Feb. 14, 977 – 992
   date: Feb 2014
+  sort_date: "2014-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -858,6 +953,7 @@
   journal: The 2014 CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Feb. 12 - Feb. 14, 1198 – 1203
   date: Feb 2014
+  sort_date: "2014-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -867,6 +963,7 @@
   journal: The 2013 KIIE Fall Conference
   volume: Sungkyunkwan Univ.(Suwon Campus), Suwon, Gyeonggi-do, Nov. 15
   date: Nov 2013
+  sort_date: "2013-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -876,6 +973,7 @@
   journal: The 2013 KIIE Fall Conference
   volume: Sungkyunkwan Univ.(Suwon Campus), Suwon, Gyeonggi-do, Nov. 15
   date: Nov 2013
+  sort_date: "2013-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -885,6 +983,7 @@
   journal: The 2013 CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Jan. 30 - Feb. 01
   date: Jan 2013
+  sort_date: "2013-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -894,6 +993,7 @@
   journal: 2013 CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Jan. 30 - Feb. 01
   date: Jan 2013
+  sort_date: "2013-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -903,6 +1003,7 @@
   journal: The 2013 CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Jan. 30 - Feb. 01
   date: Jan 2013
+  sort_date: "2013-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -912,6 +1013,7 @@
   journal: The 2012 KIIE Fall Conference
   volume: Hanyang Univ.(ERICA Campus), Ansan, Gyeonggi-do, Nov. 02
   date: Nov 2012
+  sort_date: "2012-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -921,6 +1023,7 @@
   journal: The 2012 KIIE Fall Conference
   volume: Hanyang Univ.(ERICA Campus), Ansan, Gyeonggi-do, Nov. 02
   date: Nov 2012
+  sort_date: "2012-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -930,6 +1033,7 @@
   journal: The 2012 KIIE Fall Conference
   volume: Hanyang Univ.(ERICA Campus), Ansan, Gyeonggi-do, Nov. 02
   date: Nov 2012
+  sort_date: "2012-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -939,6 +1043,7 @@
   journal: The 2012 KIIE Fall Conference
   volume: Hanyang Univ.(ERICA Campus), Ansan, Gyeonggi-do, Nov. 02
   date: Nov 2012
+  sort_date: "2012-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -948,6 +1053,7 @@
   journal: The 2012 KSPE Fall Conference
   volume: GIST, Gwangju, Oct. 24-26
   date: Oct 2012
+  sort_date: "2012-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -957,6 +1063,7 @@
   journal: The 2012 CAD/CAM Summer Conference
   volume: The Ocean Resort, Yeosu, Jeonnam, Aug. 22-24
   date: Aug 2012
+  sort_date: "2012-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -966,6 +1073,7 @@
   journal: The 2012 KSPE Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 30-Jun. 01
   date: May 2012
+  sort_date: "2012-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -975,6 +1083,7 @@
   journal: The 2012 KSPE Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 30-Jun. 01
   date: May 2012
+  sort_date: "2012-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -984,6 +1093,7 @@
   journal: The 2012 KSPE Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 30-Jun. 01
   date: May 2012
+  sort_date: "2012-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -993,6 +1103,7 @@
   journal: The 2012 KIIE/KORMS Joint Spring Conference
   volume: Hyundai Hotel, Gyeongju, May 10-11
   date: May 2012
+  sort_date: "2012-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1002,6 +1113,7 @@
   journal: The 2012 KIIE/KORMS Joint Spring Conference
   volume: Hyundai Hotel, Gyeongju, May 10-11
   date: May 2012
+  sort_date: "2012-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1011,6 +1123,7 @@
   journal: The 17th CAD/CAM Conference
   volume: Phoenix Park, PyeongChang, Feb. 01-03
   date: Feb 2012
+  sort_date: "2012-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1020,6 +1133,7 @@
   journal: The 2011 KIIE Fall Conference
   volume: Soongsil University, Seoul, Nov. 05
   date: Nov 2011
+  sort_date: "2011-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1029,6 +1143,7 @@
   journal: The 2011 KIIE Fall Conference
   volume: Soongsil University, Seoul, Nov. 05
   date: Nov 2011
+  sort_date: "2011-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1038,6 +1153,7 @@
   journal: The 2011 KSMTE Fall Conference
   volume: Daejeon Convention Center, Daejeon, Oct. 14-15
   date: Oct 2011
+  sort_date: "2011-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1047,6 +1163,7 @@
   journal: The 2011 SCM Spring Conference
   volume: The Korean Federation of Science and Technology Societies(KOFST), Seoul, Jun. 08
   date: Jun 2011
+  sort_date: "2011-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1056,6 +1173,7 @@
   journal: The 2011 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, Jun. 01-03
   date: Jun 2011
+  sort_date: "2011-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1065,6 +1183,7 @@
   journal: 2010 KIIE Fall Conference
   volume: CECO, Changwon, Nov. 10-12, 461-462
   date: Nov 2010
+  sort_date: "2010-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1074,6 +1193,7 @@
   journal: 2010 KIIE Fall Conference
   volume: Dongguk University, Seoul, Nov. 6, C7.3(1-7)
   date: Nov 2010
+  sort_date: "2010-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1083,6 +1203,7 @@
   journal: CAD/CAM Workshop
   volume: Ramada Plaza Jeju Hotel, Jeju, Aug. 25-26, 229-244
   date: Aug 2010
+  sort_date: "2010-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1092,6 +1213,7 @@
   journal: 2010 KIIE/KORMS Joint Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-4, D8_6(1-8)
   date: Jun 2010
+  sort_date: "2010-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1101,6 +1223,7 @@
   journal: 2010 KIIE/KORMS Joint Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-4, D7_4(1-8)
   date: Jun 2010
+  sort_date: "2010-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1110,6 +1233,7 @@
   journal: 2010 KIIE/KORMS Joint Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-4, D7_5(1-6)
   date: Jun 2010
+  sort_date: "2010-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1119,6 +1243,7 @@
   journal: 2010 KIIE/KORMS Joint Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-4, D5_5(1-8)
   date: Jun 2010
+  sort_date: "2010-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1128,6 +1253,7 @@
   journal: 2010 KIIE/KORMS Joint Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-4, D7_3(ppt 1-30)
   date: Jun 2010
+  sort_date: "2010-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1137,6 +1263,7 @@
   journal: 2010 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 26-28, 603-604
   date: May 2010
+  sort_date: "2010-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1146,6 +1273,7 @@
   journal: 2010 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 26-28, 483-484
   date: May 2010
+  sort_date: "2010-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1155,6 +1283,7 @@
   journal: 2010 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 26-28, 443-444
   date: May 2010
+  sort_date: "2010-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1164,6 +1293,7 @@
   journal: 2010 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, May 26-28, 441-442
   date: May 2010
+  sort_date: "2010-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1173,6 +1303,7 @@
   journal: 2010 KSMTE Spring Conference
   volume: KINTEX, Ilsan, April 14, 42
   date: Apr 2010
+  sort_date: "2010-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1182,6 +1313,7 @@
   journal: 2009 KIIE Fall Conference
   volume: Kyung Hee University(Global Campus), Suwon, Oct. 9, 1-7
   date: Oct 2009
+  sort_date: "2009-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1191,6 +1323,7 @@
   journal: 2009 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-5, 17-18
   date: Jun 2009
+  sort_date: "2009-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1200,6 +1333,7 @@
   journal: 2009 KSPE Spring Conference
   volume: Ramada Plaza Jeju Hotel, Jeju, June 3-5, 631-632
   date: Jun 2009
+  sort_date: "2009-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1209,6 +1343,7 @@
   journal: 2009 KORMS/KIIE Joint Spring Conference
   volume: Pusan National University, Busan, May 22-23, P19, 01-08
   date: May 2009
+  sort_date: "2009-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1218,6 +1353,7 @@
   journal: 2009 KORMS/KIIE Joint Spring Conference
   volume: Pusan National University, Busan, May 22-23, B1.5, 01-04
   date: May 2009
+  sort_date: "2009-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1227,6 +1363,7 @@
   journal: 2008 KIIE Fall Conference
   volume: Hanyang University, Seoul, Nov. 8, 1-7
   date: Nov 2008
+  sort_date: "2008-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1236,6 +1373,7 @@
   journal: 2007 KSPE Fall Conference
   volume: GIST, Gwangju, Nov. 6-9, 305-306
   date: Nov 2007
+  sort_date: "2007-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1245,6 +1383,7 @@
   journal: 2007 KSME Fall Conference
   volume: KAIST, Daejeon, Oct. 26, 1-5
   date: Oct 2007
+  sort_date: "2007-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1254,6 +1393,7 @@
   journal: 2007 KSME Fall Conference
   volume: KAIST, Daejeon, Oct. 26, 1-5
   date: Oct 2007
+  sort_date: "2007-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1263,6 +1403,7 @@
   journal: 2007 CAD/CAM Workshop
   volume: Seoul National University, Seoul, Aug. 23, (Session10)1-7
   date: Aug 2007
+  sort_date: "2007-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1272,6 +1413,7 @@
   journal: 2007 KSPE Spring Conference
   volume: Jeju Convention Center, Jeju, Jun. 20-22, 473-474
   date: Jun 2007
+  sort_date: "2007-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1281,6 +1423,7 @@
   journal: 2007 KSME Spring Conference
   volume: May 31-Jun. 1, 275-280
   date: May 2007
+  sort_date: "2007-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1290,6 +1433,7 @@
   journal: 2007 KORMS/KIIE Joint Spring Conference
   volume: Gyeongsang National University, GyeongNam, May 25-26, 26-31
   date: May 2007
+  sort_date: "2007-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1299,6 +1443,7 @@
   journal: 2007 KORMS/KIIE Joint Spring Conference
   volume: Seoul National University of Technology, Seoul, May 17-18, 186-186
   date: May 2007
+  sort_date: "2007-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1308,6 +1453,7 @@
   journal: 2007 CAD/CAM Spring Conference
   volume: Phoenixpark, PyoungChang, Jan. 31-Feb. 2, P47.1-9
   date: Jan 2007
+  sort_date: "2007-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1317,6 +1463,7 @@
   journal: 2007 CAD/CAM Spring Conference
   volume: Phoenixpark, PyoungChang, Jan. 31-Feb. 2, P43.1-5
   date: Jan 2007
+  sort_date: "2007-01-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1326,6 +1473,7 @@
   journal: 2006 KSPE Workshop
   volume: Seoul National University, Seoul, Dec. 8, 0-17
   date: Dec 2006
+  sort_date: "2006-12-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1335,6 +1483,7 @@
   journal: 2006 KSPE Fall Conference
   volume: Ramada Plaza Hotel, Jeju, Oct. 20-22, 477-478
   date: Oct 2006
+  sort_date: "2006-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1344,6 +1493,7 @@
   journal: 2006 KSPE Fall Conference
   volume: Ramada Plaza Hotel, Jeju, Oct. 20-22, 483-484
   date: Oct 2006
+  sort_date: "2006-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1353,6 +1503,7 @@
   journal: 2006 KSPE Fall Conference
   volume: Ramada Plaza Hotel, Jeju, Oct. 20-22, 485-486
   date: Oct 2006
+  sort_date: "2006-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1362,6 +1513,7 @@
   journal: 2006 CAD/CAM Workshop
   volume: COEX InterContinental Hotel, Seoul, Aug. 18, J4.1-J4.8
   date: Aug 2006
+  sort_date: "2006-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1371,6 +1523,7 @@
   journal: 2006 CAD/CAM Workshop
   volume: COEX InterContinental Hotel, Seoul, Aug. 18, J2.1-J2.5
   date: Aug 2006
+  sort_date: "2006-08-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1380,6 +1533,7 @@
   journal: 2006 KSME Spring Conference
   volume: Jeju International Convention Center, Jeju, Jun. 7-9, 1430-1433
   date: Jun 2006
+  sort_date: "2006-06-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1389,6 +1543,7 @@
   journal: 2006 KIIE/KORMS Joint Spring Conference
   volume: KAIST, Daejeon, May 19-20, 1-6
   date: May 2006
+  sort_date: "2006-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1398,6 +1553,7 @@
   journal: 2006 CAD/CAM Spring Conference
   volume: KAIST, Daejeon, Feb. 14-15, 1430-1433
   date: Feb 2006
+  sort_date: "2006-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1407,6 +1563,7 @@
   journal: 2006 CAD/CAM Spring Conference
   volume: Phoenixpark, PyoungChang, Feb. 9-11, 943-948
   date: Feb 2006
+  sort_date: "2006-02-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1416,6 +1573,7 @@
   journal: 2005 KIIE Fall Conference
   volume: Yonsei University, Seoul, Nov. 25, 1-6
   date: Nov 2005
+  sort_date: "2005-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1425,6 +1583,7 @@
   journal: 2004 KIIE/KORMS Joint Spring Conference
   volume: Chonbuk Univirsity, JeonJu, May 21-22, SA4-14~SA4-17
   date: May 2004
+  sort_date: "2004-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1434,6 +1593,7 @@
   journal: 2003 KIIE Fall Conference
   volume: Phoenixpark, PyoungChang, Korea, Sep. 26-27, 54-58
   date: Sep 2003
+  sort_date: "2003-09-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1443,6 +1603,7 @@
   journal: 2003 KORMS/KIIE Joint Spring Conference
   volume: Pohang, Korea, May 16-17, 800-807
   date: May 2003
+  sort_date: "2003-05-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1452,6 +1613,7 @@
   journal: 2002 KIIE Fall Conference
   volume: Suwon, Korea, Oct. 12, 624-628
   date: Oct 2002
+  sort_date: "2002-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1461,6 +1623,7 @@
   journal: 2002 KIIE Fall Conference
   volume: Suwon, Korea, Oct. 12, 369-372
   date: Oct 2002
+  sort_date: "2002-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1470,6 +1633,7 @@
   journal: 2001 KIIE Fall Conference
   volume: YoungIn, Korea, Nov. 3, 749-752
   date: Nov 2001
+  sort_date: "2001-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1479,6 +1643,7 @@
   journal: 2001 KIIE Fall Conference
   volume: YoungIn, Korea, Nov. 3, 507-510
   date: Nov 2001
+  sort_date: "2001-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1488,6 +1653,7 @@
   journal: 2001 KIIE Fall Conference
   volume: YoungIn, Korea, Nov. 3, 753-756
   date: Nov 2001
+  sort_date: "2001-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1497,6 +1663,7 @@
   journal: 2001 KORMS/KIIE Joint Spring Conference
   volume: YangYang, Korea, Apr. 27-28, 548-551
   date: Apr 2001
+  sort_date: "2001-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1506,6 +1673,7 @@
   journal: 2001 KORMS/KIIE Joint Spring Conference
   volume: YangYang, Korea, Apr. 27-28, 552-555
   date: Apr 2001
+  sort_date: "2001-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1515,6 +1683,7 @@
   journal: 2001 KORMS/KIIE Joint Spring Conference
   volume: YangYang, Korea, Apr. 27-28, 363-366
   date: Apr 2001
+  sort_date: "2001-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1524,6 +1693,7 @@
   journal: 2000 KIIE Fall Conference
   volume: B06.4, Seoul, Korea, Nov. 4
   date: Nov 2000
+  sort_date: "2000-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1533,6 +1703,7 @@
   journal: 2000 KIIE Fall Conference
   volume: A06.3, Seoul, Korea, Nov. 4
   date: Nov 2000
+  sort_date: "2000-11-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1542,6 +1713,7 @@
   journal: 2000 KIIE/KORMS Joint Spring Conference
   volume: Masan, Korea, Apr. 21-22, 36-39
   date: Apr 2000
+  sort_date: "2000-04-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1551,6 +1723,7 @@
   journal: 1999 KIIE Fall Conference
   volume: Seoul, Korea, Oct. 30, 472-475
   date: Oct 1999
+  sort_date: "1999-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''
@@ -1560,6 +1733,7 @@
   journal: 1998 KIIE Fall Conference
   volume: Seoul, Korea, Oct. 17, 235-240
   date: Oct 1998
+  sort_date: "1998-10-01"
   badge: Dom. Conf.
   tags: []
   project_link: ''

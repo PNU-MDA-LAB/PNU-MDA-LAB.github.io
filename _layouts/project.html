@@ -47,6 +47,12 @@ layout: default
                 {%- endcomment -%}
 
                 {% assign publication_links = page.publication_links | default: 'true' %}
+                {% assign international_sci = site.data.publications.international_sci | sort: 'sort_date' | reverse %}
+                {% assign international_non_sci = site.data.publications.international_non_sci | sort: 'sort_date' | reverse %}
+                {% assign domestic = site.data.publications.domestic | sort: 'sort_date' | reverse %}
+                {% assign international_conferences = site.data.publications.international_conferences | sort: 'sort_date' | reverse %}
+                {% assign domestic_conferences = site.data.publications.domestic_conferences | sort: 'sort_date' | reverse %}
+                {% assign book_chapters = site.data.publications.book_chapters | sort: 'sort_date' | reverse %}
 
                 {% if page.featured_publications and page.featured_publications.size and page.featured_publications.size > 0 %}
                   <section class="pub-category-section pub-category-section--compact" aria-label="Featured publications">
@@ -57,14 +63,14 @@ layout: default
                   {% assign has_auto_featured_pubs = false %}
 
                   {%- comment -%}Liquid doesn't support arrays of arrays reliably across versions; scan each category explicitly.{%- endcomment -%}
-                  {% for pub in site.data.publications.international_sci %}
+                  {% for pub in international_sci %}
                     {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                       {% assign has_auto_featured_pubs = true %}
                       {% break %}
                     {% endif %}
                   {% endfor %}
                   {% if has_auto_featured_pubs == false %}
-                    {% for pub in site.data.publications.international_non_sci %}
+                    {% for pub in international_non_sci %}
                       {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                         {% assign has_auto_featured_pubs = true %}
                         {% break %}
@@ -72,7 +78,7 @@ layout: default
                     {% endfor %}
                   {% endif %}
                   {% if has_auto_featured_pubs == false %}
-                    {% for pub in site.data.publications.domestic %}
+                    {% for pub in domestic %}
                       {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                         {% assign has_auto_featured_pubs = true %}
                         {% break %}
@@ -80,7 +86,7 @@ layout: default
                     {% endfor %}
                   {% endif %}
                   {% if has_auto_featured_pubs == false %}
-                    {% for pub in site.data.publications.international_conferences %}
+                    {% for pub in international_conferences %}
                       {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                         {% assign has_auto_featured_pubs = true %}
                         {% break %}
@@ -88,7 +94,7 @@ layout: default
                     {% endfor %}
                   {% endif %}
                   {% if has_auto_featured_pubs == false %}
-                    {% for pub in site.data.publications.domestic_conferences %}
+                    {% for pub in domestic_conferences %}
                       {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                         {% assign has_auto_featured_pubs = true %}
                         {% break %}
@@ -96,7 +102,7 @@ layout: default
                     {% endfor %}
                   {% endif %}
                   {% if has_auto_featured_pubs == false %}
-                    {% for pub in site.data.publications.book_chapters %}
+                    {% for pub in book_chapters %}
                       {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                         {% assign has_auto_featured_pubs = true %}
                         {% break %}
@@ -110,7 +116,7 @@ layout: default
                       <div class="pub-cards-list">
                         {% assign featured_count = 0 %}
 
-                        {% for pub in site.data.publications.international_sci %}
+                        {% for pub in international_sci %}
                           {% if featured_count >= featured_publications_limit %}{% break %}{% endif %}
                           {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                             {% include publication_card.html pub=pub showTags='false' titleLink='paper' publication_links=publication_links %}
@@ -118,7 +124,7 @@ layout: default
                           {% endif %}
                         {% endfor %}
 
-                        {% for pub in site.data.publications.international_non_sci %}
+                        {% for pub in international_non_sci %}
                           {% if featured_count >= featured_publications_limit %}{% break %}{% endif %}
                           {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                             {% include publication_card.html pub=pub showTags='false' titleLink='paper' publication_links=publication_links %}
@@ -126,7 +132,7 @@ layout: default
                           {% endif %}
                         {% endfor %}
 
-                        {% for pub in site.data.publications.domestic %}
+                        {% for pub in domestic %}
                           {% if featured_count >= featured_publications_limit %}{% break %}{% endif %}
                           {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                             {% include publication_card.html pub=pub showTags='false' titleLink='paper' publication_links=publication_links %}
@@ -134,7 +140,7 @@ layout: default
                           {% endif %}
                         {% endfor %}
 
-                        {% for pub in site.data.publications.international_conferences %}
+                        {% for pub in international_conferences %}
                           {% if featured_count >= featured_publications_limit %}{% break %}{% endif %}
                           {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                             {% include publication_card.html pub=pub showTags='false' titleLink='paper' publication_links=publication_links %}
@@ -142,7 +148,7 @@ layout: default
                           {% endif %}
                         {% endfor %}
 
-                        {% for pub in site.data.publications.domestic_conferences %}
+                        {% for pub in domestic_conferences %}
                           {% if featured_count >= featured_publications_limit %}{% break %}{% endif %}
                           {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                             {% include publication_card.html pub=pub showTags='false' titleLink='paper' publication_links=publication_links %}
@@ -150,7 +156,7 @@ layout: default
                           {% endif %}
                         {% endfor %}
 
-                        {% for pub in site.data.publications.book_chapters %}
+                        {% for pub in book_chapters %}
                           {% if featured_count >= featured_publications_limit %}{% break %}{% endif %}
                           {% if pub.project_link and pub.project_link != '' and pub.project_link == current_project_url %}
                             {% include publication_card.html pub=pub showTags='false' titleLink='paper' publication_links=publication_links %}

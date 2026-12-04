@@ -147,7 +147,7 @@ layout: default
   <div class="container">
     <h2 class="section-title">Latest News</h2>
     <div class="news-grid">
-      {% assign posts = site.posts | limit: 3 %}
+      {% assign posts = site.posts | sort: 'date' | reverse | limit: 3 %}
       {% if posts.size > 0 %}
         {% for post in posts %}
         <article class="news-card">

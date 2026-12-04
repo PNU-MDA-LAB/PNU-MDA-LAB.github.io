@@ -1,8 +1,9 @@
-- title: "The Effects of Smart Logistics Technology Utilization on Performance through Supply Chain Management Capabilities"
+﻿- title: "The Effects of Smart Logistics Technology Utilization on Performance through Supply Chain Management Capabilities"
   authors: "Youngtae Park, Kwangyeol Ryu, and Yeonsung Cho*"
   journal: "International Commerce and Information Review"
   volume: "28(3), 263-289"
   date: "September 2026"
+  sort_date: "2026-09-01"
   badge: "KCI"
   tags: ["Smart Logistics", "Supply Chain Management"]
   project_link: ""
@@ -14,6 +15,7 @@
   journal: "Korea International Commerce Review"
   volume: "41(1), 155-175"
   date: "March 2026"
+  sort_date: "2026-03-01"
   badge: "KCI"
   tags: ["Smart Logistics", "Supply Chain Management"]
   project_link: ""
@@ -25,6 +27,7 @@
   journal: "Journal of the Korean Institute of Industrial Engineers"
   volume: "51(4), 299-313"
   date: "August 2025"
+  sort_date: "2025-08-01"
   badge: "Domestic"
   tags: ["Constraint Programming", "Timetabling", "Optimization"]
   project_link: ""
@@ -36,6 +39,7 @@
   journal: "Korea International Commerce Review"
   volume: "40(1), 123-142"
   date: "March 2025"
+  sort_date: "2025-03-01"
   badge: "Domestic"
   tags: ["Smart Logistics", "AI"]
   project_link: ""
@@ -47,6 +51,7 @@
   journal: "Journal of Institute of Control, Robotics and Systems"
   volume: "30(11), 1245-1253"
   date: "November 2024"
+  sort_date: "2024-11-01"
   badge: "Domestic"
   tags: ["Machine Vision", "Lasso Regression"]
   project_link: ""
@@ -58,6 +63,7 @@
   journal: "Korea International Commerce Review"
   volume: "37(2), 173-190"
   date: "June 2022"
+  sort_date: "2022-06-01"
   badge: "Domestic"
   tags: ["AI", "Cold-chain", "Energy"]
   project_link: ""
@@ -69,6 +75,7 @@
   journal: "Journal of International Trade and Insurance"
   volume: "22(6), 41-50"
   date: "December 2021"
+  sort_date: "2021-12-01"
   badge: "KCI"
   tags: ["Smart Logistics", "Certification"]
   project_link: ""
@@ -80,6 +87,7 @@
   journal: "Journal of the Korean Society of Supply Chain Management"
   volume: "21(2), 53-61"
   date: "October 2021"
+  sort_date: "2021-10-01"
   badge: "Domestic"
   tags: ["AI", "Cold-chain", "Prediction"]
   project_link: ""
@@ -91,6 +99,7 @@
   journal: "Journal of the Korean Institute of Industrial Engineers"
   volume: "47(2), 160-173"
   date: "April 2021"
+  sort_date: "2021-04-01"
   badge: "Domestic"
   tags: ["Reconfigurable Manufacturing", "Goal Model"]
   project_link: ""
@@ -102,6 +111,7 @@
   journal: "Korea International Commerce Review"
   volume: "35(2), 325-340"
   date: "June 2020"
+  sort_date: "2020-06-01"
   badge: "Domestic"
   tags: ["Industry 4.0", "Business Model", "Port"]
   project_link: ""
@@ -113,6 +123,7 @@
   journal: "Korean Journal of Computational Design and Engineering"
   volume: "24(1), 103-113"
   date: "March 2019"
+  sort_date: "2019-03-01"
   badge: "Domestic"
   tags: ["Process Modeling", "Manufacturing"]
   project_link: ""
@@ -124,6 +135,7 @@
   journal: "Korean Journal of Computational Design and Engineering"
   volume: "22(2), 129-140"
   date: "June 2017"
+  sort_date: "2017-06-01"
   badge: "Domestic"
   tags: ["System Layout", "TOC", "Reconfigurable"]
   project_link: ""
@@ -135,6 +147,7 @@
   journal: "Journal of Information Technology and Architecture"
   volume: "13(1), 77-90"
   date: "March 2016"
+  sort_date: "2016-03-01"
   badge: "Domestic"
   tags: ["Negotiation", "Reconfiguration"]
   project_link: ""
@@ -146,6 +159,7 @@
   journal: "Journal of Information Technology and Architecture"
   volume: "12(4), 629-637"
   date: "December 2015"
+  sort_date: "2015-12-01"
   badge: "Domestic"
   tags: ["Optimization", "Inventory", "Perishable"]
   project_link: ""
@@ -157,6 +171,7 @@
   journal: "Journal of the Society of Korea Industrial and Systems Engineering"
   volume: "38(4), 149-158"
   date: "December 2015"
+  sort_date: "2015-12-01"
   badge: "Domestic"
   tags: ["Simulation", "Productivity"]
   project_link: ""
@@ -168,6 +183,7 @@
   journal: "CAD/CAM Review"
   volume: "20(1), 39-49"
   date: "March 2014"
+  sort_date: "2014-03-01"
   badge: "Domestic"
   tags: ["Smart Manufacturing", "MES"]
   project_link: ""
@@ -179,6 +195,7 @@
   journal: "Journal of the Korean Society of Precision Engineering"
   volume: "30(5), 480-485"
   date: "May 2013"
+  sort_date: "2013-05-01"
   badge: "Domestic"
   tags: ["Energy Monitoring", "CNC"]
   project_link: ""
@@ -190,6 +207,7 @@
   journal: "Transactions of the Society of CAD/CAM Engineers"
   volume: "17(6), 425-435"
   date: "December 2012"
+  sort_date: "2012-12-01"
   badge: "Domestic"
   tags: ["Green BOM", "Eco-friendly"]
   project_link: ""
@@ -201,6 +219,7 @@
   journal: "Transactions of the Society of CAD/CAM Engineers"
   volume: "17(4), 294-302"
   date: "August 2012"
+  sort_date: "2012-08-01"
   badge: "Domestic"
   tags: ["Process Mining", "PLM"]
   project_link: ""
@@ -212,6 +231,7 @@
   journal: "Journal of the Korean Society of Precision Engineering"
   volume: "29(4), 386-394"
   date: "April 2012"
+  sort_date: "2012-04-01"
   badge: "Domestic"
   tags: ["FMS", "Job Shop"]
   project_link: ""
@@ -223,6 +243,7 @@
   journal: "IE Interfaces"
   volume: "25(1), 21-30"
   date: "March 2012"
+  sort_date: "2012-03-01"
   badge: "Domestic"
   tags: ["Supply Chain", "Supplier Discovery"]
   project_link: ""
@@ -234,6 +255,7 @@
   journal: "IE Interfaces"
   volume: "25(1), 52-63"
   date: "March 2012"
+  sort_date: "2012-03-01"
   badge: "Domestic"
   tags: ["SME", "Collaboration", "Assessment"]
   project_link: ""
@@ -245,6 +267,7 @@
   journal: "Journal of the Korean Institute of Industrial Engineers"
   volume: "37(4), 323-330"
   date: "December 2011"
+  sort_date: "2011-12-01"
   badge: "Domestic"
   tags: ["Supply Chain", "Revenue Sharing", "Trust"]
   project_link: ""
@@ -256,6 +279,7 @@
   journal: "The Magazine of the CAD/CAM, Society of CAD/CAM Engineers"
   volume: "17(2), 56-63"
   date: "August 2011"
+  sort_date: "2011-08-01"
   badge: "Domestic"
   tags: ["Web-based", "Process Improvement"]
   project_link: ""
@@ -267,6 +291,7 @@
   journal: "The Magazine of the IEEK, The Institute of Electronics Engineers of Korea"
   volume: "38(3), 22-26"
   date: "March 2011"
+  sort_date: "2011-03-01"
   badge: "Domestic"
   tags: ["Production System", "FMC"]
   project_link: ""
@@ -278,6 +303,7 @@
   journal: "Journal of the Korean Society for Aeronautical & Space Sciences"
   volume: "38(11), 1123-1129"
   date: "November 2010"
+  sort_date: "2010-11-01"
   badge: "Domestic"
   tags: ["Measurement", "Aircraft", "Aerospace"]
   project_link: ""
@@ -289,6 +315,7 @@
   journal: "Journal of the Korean Institute of Industrial Engineers"
   volume: "36(3), 176-185"
   date: "September 2010"
+  sort_date: "2010-09-01"
   badge: "Domestic"
   tags: ["Process Modeling", "Collaboration"]
   project_link: ""
@@ -300,6 +327,7 @@
   journal: "Journal of Korea Society of Machine Tool Engineers"
   volume: "19(3), 19-25"
   date: "June 2010"
+  sort_date: "2010-06-01"
   badge: "Domestic"
   tags: ["Collaboration", "Reconfiguration"]
   project_link: ""
@@ -311,6 +339,7 @@
   journal: "IE Interfaces"
   volume: "23(2), 183-193"
   date: "June 2010"
+  sort_date: "2010-06-01"
   badge: "Domestic"
   tags: ["Collaboration", "Manufacturing"]
   project_link: ""
@@ -322,6 +351,7 @@
   journal: "Journal of the Korean Society for Precision Engineering"
   volume: "26(1), 24-29"
   date: "January 2009"
+  sort_date: "2009-01-01"
   badge: "Domestic"
   tags: ["Remanufacturing", "Evaluation"]
   project_link: ""
@@ -333,6 +363,7 @@
   journal: "Journal of Industrial Technology"
   volume: "16, 183-203"
   date: "July 2007"
+  sort_date: "2007-07-01"
   badge: "Domestic"
   tags: ["Fuzzy ANP", "Design Collaboration"]
   project_link: ""
@@ -344,6 +375,7 @@
   journal: "IE Interfaces"
   volume: "18(3), 221-233"
   date: "September 2005"
+  sort_date: "2005-09-01"
   badge: "Domestic"
   tags: ["Process Modeling", "e-Manufacturing"]
   project_link: ""

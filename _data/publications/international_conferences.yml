@@ -1,8 +1,9 @@
-- title: Collaborative Robot Operation Framework Based on Fractal Fuzzy Ontology Modeling
+﻿- title: Collaborative Robot Operation Framework Based on Fractal Fuzzy Ontology Modeling
   authors: Siku Kim, Kwangyeol Ryu
   journal: 25th Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2025), Hangzhou
   volume: China, Nov. 7-11.
   date: November 2025
+  sort_date: "2025-11-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -15,6 +16,7 @@
   journal: 25th Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2025), Hangzhou
   volume: China, Nov. 7-11.
   date: November 2025
+  sort_date: "2025-11-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -24,6 +26,7 @@
   journal: 19th International Conference on Innovative Computing Information and Control (ICICIC2025)
   volume: Kitakyushu, Japan, Aug. 26-29
   date: August 2025
+  sort_date: "2025-08-01"
   badge: Intl. Conf.
   tags: 
   - Logistics
@@ -34,6 +37,7 @@
   journal: The 51st International Conference on Computers and Industrial Engineering (CIE51), UNSW Sydney
   volume: Australia, Dec. 9-11.
   date: December 2024
+  sort_date: "2024-12-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -46,6 +50,7 @@
   journal: The 51st International Conference on Computers and Industrial Engineering (CIE51), UNSW Sydney
   volume: Australia, Dec. 9-11.
   date: December 2024
+  sort_date: "2024-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -55,6 +60,7 @@
   journal: The 51st International Conference on Computers and Industrial Engineering (CIE51), UNSW Sydney
   volume: Australia, Dec. 9-11.
   date: December 2024
+  sort_date: "2024-12-01"
   badge: Intl. Conf.
   tags:
   - Sensor Fusion
@@ -67,6 +73,7 @@
   journal: 24th Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2024), Chiang Mai
   volume: Thailand, Nov. 11-14.
   date: November 2024
+  sort_date: "2024-11-01"
   badge: Intl. Conf.
   tags:
   - Ontology
@@ -79,6 +86,7 @@
   journal: 24th Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2024), Chiang Mai
   volume: Thailand, Nov. 11-14.
   date: November 2024
+  sort_date: "2024-11-01"
   badge: Intl. Conf.
   tags:
   - Ontology
@@ -91,6 +99,7 @@
   journal: 24th Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2024), Chiang Mai
   volume: Thailand, Nov. 11-14.
   date: November 2024
+  sort_date: "2024-11-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -103,6 +112,7 @@
   journal: '2024 Management Innovation Conference: Frontier of Technology, Intelligence and Analytics, Busan'
   volume: Korea, Oct. 13-14.
   date: October 2024
+  sort_date: "2024-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -112,6 +122,7 @@
   journal: Advances in Production Management Systems (APMS 2024), Chemnitz
   volume: Germany, Sept. 8-12.
   date: September 2024
+  sort_date: "2024-09-01"
   badge: Intl. Conf.
   tags:
   - Ontology
@@ -124,6 +135,7 @@
   journal: 23rd Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2023), Kuala Lumpur
   volume: Malaysia, Oct. 22-26.
   date: October 2023
+  sort_date: "2023-10-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -135,6 +147,7 @@
   journal: 23rd Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2023), Kuala Lumpur
   volume: Malaysia, Oct. 22-26.
   date: October 2023
+  sort_date: "2023-10-01"
   badge: Intl. Conf.
   tags:
   - Ontology
@@ -147,6 +160,7 @@
   journal: 23rd Asia Pacific Industrial Engineering & Management System Conference (APIEMS 2023), Kuala Lumpur
   volume: Malaysia, Oct. 22-26.
   date: October 2023
+  sort_date: "2023-10-01"
   badge: Intl. Conf.
   tags:
   - Deep Learning
@@ -158,6 +172,7 @@
   journal: International Conference on PRecision Engineering and Sustainable Manufacturing (PRESM 2023), Okinawa
   volume: Japan, Jul. 16-21. (Poster)
   date: July 2023
+  sort_date: "2023-07-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -170,6 +185,7 @@
   journal: International Conference on PRecision Engineering and Sustainable Manufacturing (PRESM 2023), Okinawa
   volume: Japan, Jul. 16-21. (Poster)
   date: July 2023
+  sort_date: "2023-07-01"
   badge: Intl. Conf.
   tags:
   - Mixed Reality
@@ -181,6 +197,7 @@
   journal: 32nd International Conference Flexible Automation and Intelligent Manufacturing (FAIM 2023), Porto
   volume: Portugal, Jun. 18-21.
   date: June 2023
+  sort_date: "2023-06-01"
   badge: Intl. Conf.
   tags:
   - Deep RL
@@ -193,6 +210,7 @@
   journal: 32nd International Conference Flexible Automation and Intelligent Manufacturing (FAIM 2023), Porto
   volume: Portugal, Jun. 18-21.
   date: June 2023
+  sort_date: "2023-06-01"
   badge: Intl. Conf.
   tags:
   - Ontology
@@ -205,6 +223,7 @@
   journal: 32nd International Conference Flexible Automation and Intelligent Manufacturing (FAIM 2023), Porto
   volume: Portugal, Jun. 18-21. (Poster)
   date: June 2023
+  sort_date: "2023-06-01"
   badge: Intl. Conf.
   tags:
   - CNN
@@ -216,6 +235,7 @@
   journal: International Symposium on Information and Knowledge Management (ISIKM2022), Onsite(Guangzhou, Shina / Kumamoto
   volume: Japan) and Online, Mar. 25-26.
   date: March 2022
+  sort_date: "2022-03-01"
   badge: Intl. Conf.
   tags:
   - CNN
@@ -227,6 +247,7 @@
   journal: International Symposium on Information and Knowledge Management (ISIKM2022), Onsite(Guangzhou, Shina / Kumamoto
   volume: Japan) and Online, Mar. 25-26.
   date: March 2022
+  sort_date: "2022-03-01"
   badge: Intl. Conf.
   tags:
   - Cold-chain
@@ -238,6 +259,7 @@
   journal: International Symposium on Information and Knowledge Management (ISIKM2022), Onsite(Guangzhou, Shina / Kumamoto
   volume: Japan) and Online, Mar. 25-26.
   date: March 2022
+  sort_date: "2022-03-01"
   badge: Intl. Conf.
   tags:
   - Semantic Network
@@ -249,6 +271,7 @@
   journal: International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2020), Athenes
   volume: Greece, Jun. 15 - Jun. 18.
   date: June 2020
+  sort_date: "2020-06-01"
   badge: Intl. Conf.
   tags:
   - Process Modeling
@@ -260,6 +283,7 @@
   journal: International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2020), Athenes
   volume: Greece, Jun. 15 - Jun. 18.
   date: June 2020
+  sort_date: "2020-06-01"
   badge: Intl. Conf.
   tags:
   - Reconfigurable
@@ -271,6 +295,7 @@
   journal: International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2020), Athenes
   volume: Greece, Jun. 15 - Jun. 18.
   date: June 2020
+  sort_date: "2020-06-01"
   badge: Intl. Conf.
   tags:
   - Goal Model
@@ -282,6 +307,7 @@
   journal: International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2020), Athenes
   volume: Greece, Jun. 15 - Jun. 18.
   date: June 2020
+  sort_date: "2020-06-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -293,6 +319,7 @@
   journal: International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2020), Athenes
   volume: Greece, Jun. 15 - Jun. 18.
   date: June 2020
+  sort_date: "2020-06-01"
   badge: Intl. Conf.
   tags:
   - Quality Management
@@ -304,6 +331,7 @@
   journal: International Conference on Industrial Enterprise and System Engineering (ICoIESE), Bali
   volume: Indonesia, Mar. 4 - Mar. 5.
   date: March 2020
+  sort_date: "2020-03-01"
   badge: Intl. Conf.
   tags:
   - Deep Learning
@@ -315,6 +343,7 @@
   journal: International Conference on Industrial Enterprise and System Engineering (ICoIESE), Bali
   volume: Indonesia, Mar. 4 - Mar. 5.
   date: March 2020
+  sort_date: "2020-03-01"
   badge: Intl. Conf.
   tags:
   - C-RMS
@@ -326,6 +355,7 @@
   journal: The 20th Asia Pacific Industrial Engineering and Management Systems (APIEMS 2019), Hotel Kanazawa, Kanazawa
   volume: Japan, Dec. 2 – Dec. 5.
   date: December 2019
+  sort_date: "2019-12-01"
   badge: Intl. Conf.
   tags:
   - HRC
@@ -337,6 +367,7 @@
   journal: International Symposium on Precision Engineering and Sustainable Manufacturing (PRESM2019), The Nalod Da Nang Hotel, Da Nang
   volume: Vietnam, Jul 10 - Jul. 13.
   date: July 2019
+  sort_date: "2019-07-01"
   badge: Intl. Conf.
   tags:
   - CNN
@@ -348,6 +379,7 @@
   journal: International Symposium on Precision Engineering and Sustainable Manufacturing (PRESM2019), The Nalod Da Nang Hotel, Da Nang
   volume: Vietnam, Jul 10 - Jul. 13.
   date: July 2019
+  sort_date: "2019-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -357,6 +389,7 @@
   journal: International Symposium on Precision Engineering and Sustainable Manufacturing (PRESM2019), The Nalod Da Nang Hotel, Da Nang
   volume: Vietnam, Jul 10 - Jul. 13.
   date: July 2019
+  sort_date: "2019-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -366,6 +399,7 @@
   journal: 'International Congress and Conferences on Computational Design and Engineering (i3CDE 2019): Smart Manufacturing (ICSM 2019), Park Royal Penang Resort, Penang'
   volume: Malaysia, Jul. 7 – 10.
   date: July 2019
+  sort_date: "2019-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -375,6 +409,7 @@
   journal: 'International Congress and Conferences on Computational Design and Engineering (i3CDE 2019): Smart Manufacturing (ICSM 2019), Park Royal Penang Resort, Penang'
   volume: Malaysia, Jul. 7 – 10.
   date: July 2019
+  sort_date: "2019-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -384,6 +419,7 @@
   journal: 'International Congress and Conferences on Computational Design and Engineering (i3CDE 2019): Smart Manufacturing (ICSM 2019), Park Royal Penang Resort, Penang'
   volume: Malaysia, Jul. 7 – 10.
   date: July 2019
+  sort_date: "2019-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -393,6 +429,7 @@
   journal: Seoul National University, Seoul, Korea
   volume: Aug. 26 - Aug. 30, 327-334.
   date: August 2018
+  sort_date: "2018-08-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -402,6 +439,7 @@
   journal: IFIP International Conference on Advances in Production Management Systems (APMS2018), Seoul National University, Seoul, Korea
   volume: Aug. 26 - Aug. 30, 482-489.
   date: August 2018
+  sort_date: "2018-08-01"
   badge: Intl. Conf.
   tags:
   - AR
@@ -414,6 +452,7 @@
   journal: International Conference on Innovation Convergence Technology (ICICT2018), Azimut Hotel, Vladivostok
   volume: Russia, Jul. 17 - Jul. 20.
   date: July 2018
+  sort_date: "2018-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -423,6 +462,7 @@
   journal: Azimut Hotel, Vladivostok
   volume: Russia, Jul. 17 - Jul. 20.
   date: July 2018
+  sort_date: "2018-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -432,6 +472,7 @@
   journal: Azimut Hotel, Vladivostok
   volume: Russia, Jul. 17 - Jul. 20.
   date: July 2018
+  sort_date: "2018-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -441,6 +482,7 @@
   journal: Azimut Hotel, Vladivostok
   volume: Russia, Jul. 17 - Jul. 20.
   date: July 2018
+  sort_date: "2018-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -450,6 +492,7 @@
   journal: Azimut Hotel, Vladivostok
   volume: Russia, Jul. 17 - Jul. 20.
   date: July 2018
+  sort_date: "2018-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -459,6 +502,7 @@
   journal: 2018 International Symposium on Internet-of-Things and Management Reform (ISIoTMR2018), Kumamoto City International Center, Kumamoto
   volume: Japan, Apr. 11 - Apr. 15.
   date: April 2018
+  sort_date: "2018-04-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -468,6 +512,7 @@
   journal: 2018 International Symposium on Internet-of-Things and Management Reform (ISIoTMR2018), Kumamoto City International Center, Kumamoto
   volume: Japan, Apr. 11 - Apr. 15.
   date: April 2018
+  sort_date: "2018-04-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -477,6 +522,7 @@
   journal: AONE Hotel, Jakarta
   volume: Indonesia, Jan. 22 – Jan. 23.
   date: January 2018
+  sort_date: "2018-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -486,6 +532,7 @@
   journal: 5th International Conference on Machine Design and Manufacturing Engineering (ICMDME 2018), AONE Hotel, Jakarta
   volume: Indonesia, Jan. 22 – Jan. 23.
   date: January 2018
+  sort_date: "2018-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -495,6 +542,7 @@
   journal: Complesso San Geminiano, Modena
   volume: Italy, 1085-1092. (2.4-326)
   date: '2017'
+  sort_date: "2017-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -504,6 +552,7 @@
   journal: Complesso San Geminiano, Modena
   volume: Italy,, 1004-1011. ()
   date: '2017'
+  sort_date: "2017-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -513,6 +562,7 @@
   journal: Complesso San Geminiano, Modena
   volume: Italy, 965-972. S
   date: '2017'
+  sort_date: "2017-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -522,6 +572,7 @@
   journal: Bail Nusa Dua Convention Center, Bali
   volume: Indonesia, June. 21 - June. 25. (PP112 / 432)
   date: June 2016
+  sort_date: "2016-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -531,6 +582,7 @@
   journal: Bail Nusa Dua Convention Center, Bali
   volume: Indonesia, June. 21 - June. 25. (PP114 / 437)
   date: June 2016
+  sort_date: "2016-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -540,6 +592,7 @@
   journal: Sheraton Saigon Hotel, Ho Chi Minh City
   volume: Vietnam, Dec. 08 - Dec. 11.
   date: December 2015
+  sort_date: "2015-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -549,6 +602,7 @@
   journal: Sheraton Saigon Hotel, Ho Chi Minh City
   volume: Vietnam, Dec. 08 - Dec. 11.
   date: December 2015
+  sort_date: "2015-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -558,6 +612,7 @@
   journal: KAIST, Daejeon
   volume: Korea, Oct. 16 - 18.
   date: October 2015
+  sort_date: "2015-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -567,6 +622,7 @@
   journal: Shangri-La Hotel, Qingdao
   volume: China, Jun. 23 - Jun. 27. (OP119)
   date: June 2015
+  sort_date: "2015-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -576,6 +632,7 @@
   journal: Shangri-La Hotel, Qingdao
   volume: China, Jun. 23 - Jun. 27. (OP118)
   date: June 2015
+  sort_date: "2015-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -585,6 +642,7 @@
   journal: Shangri-La Hotel, Qingdao
   volume: China, Jun. 23 - Jun. 27. (OP117)
   date: June 2015
+  sort_date: "2015-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -594,6 +652,7 @@
   journal: Simulation and Visualization Methods (MSV'14), Monte Carlo Resort, Las Vegas, Nevada, USA
   volume: Jul. 21 - Jul. 24, 47-51.
   date: July 2014
+  sort_date: "2014-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -603,6 +662,7 @@
   journal: Monte Carlo Resort, Las Vegas, Nevada
   volume: USA, Jul. 21- Jul. 24,153-163.
   date: July 2014
+  sort_date: "2014-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -612,6 +672,7 @@
   journal: 24th International Conference on Flexible Automation and Intelligent Manufacturing (FAIM2014), San Antonio, Texas
   volume: May.20 - May.23, 161-168.
   date: May 2014
+  sort_date: "2014-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -621,6 +682,7 @@
   journal: San Antonio, Texas
   volume: May.20 - May.23, 169-176.
   date: May 2014
+  sort_date: "2014-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -630,6 +692,7 @@
   journal: HsinChu
   volume: Taiwan, Jan. 18.
   date: January 2014
+  sort_date: "2014-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -639,6 +702,7 @@
   journal: 17th International Conference on Industrial Engineering Theory, Applications and Practice (IJIE 2013), Busan, Korea
   volume: Oct.6-Oct.9, 1128-1133.
   date: October 2013
+  sort_date: "2013-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -648,6 +712,7 @@
   journal: 17th International Conference on Industrial Engineering Theory, Applications and Practice (IJIE 2013), Busan, Korea
   volume: Oct.6-Oct.9, 1022-1027.
   date: October 2013
+  sort_date: "2013-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -657,6 +722,7 @@
   journal: 17th International Conference on Industrial Engineering Theory, Applications and Practice (IJIE 2013), Busan, Korea
   volume: Oct.6-Oct.9, 619-625.
   date: October 2013
+  sort_date: "2013-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -666,6 +732,7 @@
   journal: 17th International Conference on Industrial Engineering Theory, Applications and Practice (IJIE 2013), Busan, Korea
   volume: Oct.6-Oct.9, 1028-1033.
   date: October 2013
+  sort_date: "2013-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -675,6 +742,7 @@
   journal: 17th International Conference on Industrial Engineering Theory, Applications and Practice (IJIE 2013), Busan, Korea
   volume: Oct.6-Oct.9, 1144-1154.
   date: October 2013
+  sort_date: "2013-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -684,6 +752,7 @@
   journal: International Conference on Advances in Production Management Systems (APMS 2013), Pennsylvania, U.S.A
   volume: Sep.9-Sep.12, 352-360.
   date: September 2013
+  sort_date: "2013-09-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -693,6 +762,7 @@
   journal: International Symposium on Green Manufacturing and Applications (ISGMA 2013), Hawaii
   volume: U.S.A. Jun.25-Jun.29, 1-9.
   date: June 2013
+  sort_date: "2013-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -702,6 +772,7 @@
   journal: International Symposium on Green Manufacturing and Applications (ISGMA 2013), Hawaii
   volume: U.S.A. Jun.25-Jun.29, 1-7.
   date: June 2013
+  sort_date: "2013-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -711,6 +782,7 @@
   journal: International Symposium on Green Manufacturing and Applications (ISGMA 2013), Hawaii
   volume: U.S.A. Jun.25-Jun.29, 1-8.
   date: June 2013
+  sort_date: "2013-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -720,6 +792,7 @@
   journal: International Symposium on Green Manufacturing and Applications (ISGMA 2013)
   volume: Hawaii, U.S.A. Jun.25-Jun.29.
   date: June 2013
+  sort_date: "2013-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -729,6 +802,7 @@
   journal: International Symposium on Green Manufacturing and Applications (ISGMA 2013)
   volume: Hawaii, U.S.A. Jun.25-Jun.29.
   date: June 2013
+  sort_date: "2013-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -738,6 +812,7 @@
   journal: Radisson Blu Hotel Pudong Centry Park, Shanghai, China
   volume: Feb.27-Mar.02, 431-438.
   date: February 2013
+  sort_date: "2013-02-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -747,6 +822,7 @@
   journal: Radisson Blu Hotel Pudong Centry Park, Shanghai
   volume: China, Feb.27-Mar.02,423-430.
   date: February 2013
+  sort_date: "2013-02-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -756,6 +832,7 @@
   journal: Patong Beacu, Phuket, Thailand
   volume: Dec. 02-05, 542-549.
   date: December 2012
+  sort_date: "2012-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -765,6 +842,7 @@
   journal: Information and Control (ICICIC2012), Shanghai
   volume: China, Nov. 04-06.
   date: November 2012
+  sort_date: "2012-11-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -774,6 +852,7 @@
   journal: Information and Control (ICICIC2012), Shanghai
   volume: China, Nov. 04-06.
   date: November 2012
+  sort_date: "2012-11-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -783,6 +862,7 @@
   journal: Budapest
   volume: Hungary, Aug. 20-24.
   date: August 2012
+  sort_date: "2012-08-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -792,6 +872,7 @@
   journal: Helsinki, Finland
   volume: 'Jun. 10-13, 1-9 (Paper ID: 1195).'
   date: June 2012
+  sort_date: "2012-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -801,6 +882,7 @@
   journal: Helsinki, Finland
   volume: 'Jun. 10-13, 1-8 (Paper ID: 1193).'
   date: June 2012
+  sort_date: "2012-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -810,6 +892,7 @@
   journal: Kuala Lumpur, Malaysia
   volume: Feb. 19-21, 584-590.
   date: February 2012
+  sort_date: "2012-02-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -819,6 +902,7 @@
   journal: Kuala Lumpur, Malaysia
   volume: Feb. 19-21, 311-315.
   date: February 2012
+  sort_date: "2012-02-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -828,6 +912,7 @@
   journal: Information and Control (ICICIC2011), Kitakyushu
   volume: Japan, Dec. 22-24.
   date: December 2011
+  sort_date: "2011-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -837,6 +922,7 @@
   journal: Guangzhou
   volume: China, Dec.20-21.
   date: December 2011
+  sort_date: "2011-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -846,6 +932,7 @@
   journal: Indian Institutue of Technology Kharagpur
   volume: India, Dec.16-18.
   date: December 2011
+  sort_date: "2011-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -855,6 +942,7 @@
   journal: Stuttgart
   volume: Germany, Jul.31-Aug.04.
   date: July 2011
+  sort_date: "2011-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -864,6 +952,7 @@
   journal: Stuttgart
   volume: Germany, Jul.31-Aug.04.
   date: July 2011
+  sort_date: "2011-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -873,6 +962,7 @@
   journal: Stuttgart
   volume: Germany, Jul.31-Aug.04.
   date: July 2011
+  sort_date: "2011-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -882,6 +972,7 @@
   journal: Stuttgart
   volume: Germany, Jul.31-Aug.04.
   date: July 2011
+  sort_date: "2011-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -891,6 +982,7 @@
   journal: Taiwan
   volume: June 26-29.
   date: June 2011
+  sort_date: "2011-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -900,6 +992,7 @@
   journal: Taiwan
   volume: June 26-29.
   date: June 2011
+  sort_date: "2011-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -909,6 +1002,7 @@
   journal: Taiwan
   volume: June 26-29.
   date: June 2011
+  sort_date: "2011-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -918,6 +1012,7 @@
   journal: Taiwan
   volume: June 26-29.
   date: June 2011
+  sort_date: "2011-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -927,6 +1022,7 @@
   journal: Qingdao
   volume: China, May 1-3.
   date: May 2011
+  sort_date: "2011-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -936,6 +1032,7 @@
   journal: Information and Control (ICICIC2010), Xi'an
   volume: China, Dec. 20-22.
   date: December 2010
+  sort_date: "2010-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -945,6 +1042,7 @@
   journal: Information and Control (ICICIC2010), Xi'an
   volume: China, Dec. 20-22.
   date: December 2010
+  sort_date: "2010-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -954,6 +1052,7 @@
   journal: Information and Control (ICICIC2010), Xi'an
   volume: China, Dec. 20-22.
   date: December 2010
+  sort_date: "2010-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -963,6 +1062,7 @@
   journal: D1-SCMIV, Pusan National University, Korea
   volume: Sep. 15-17, 348-355.
   date: September 2010
+  sort_date: "2010-09-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -972,6 +1072,7 @@
   journal: Budapest
   volume: Hungary, Aug. 23-27.
   date: August 2010
+  sort_date: "2010-08-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -981,6 +1082,7 @@
   journal: TP-Gb(cie257kr-2), Awaji island, Japan
   volume: July 25-28, 1-6.
   date: July 2010
+  sort_date: "2010-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -990,6 +1092,7 @@
   journal: MP-Db(cie257kr-1), Awaji island, Japan
   volume: July 25-28, 1-6.
   date: July 2010
+  sort_date: "2010-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -999,6 +1102,7 @@
   journal: WA-Gb(cie355kr-1), Awaji island, Japan
   volume: July 25-28, 1-6. Best Student Paper Award)
   date: July 2010
+  sort_date: "2010-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1008,6 +1112,7 @@
   journal: Lugano, Switzerland
   volume: June 21-23, 1-8.
   date: June 2010
+  sort_date: "2010-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1017,6 +1122,7 @@
   journal: Kitakyushu, Japan
   volume: Dec. 14-16, 2472-2480.
   date: December 2009
+  sort_date: "2009-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1026,6 +1132,7 @@
   journal: Kitakyushu, Japan
   volume: Dec. 14-16, 2481-2488.
   date: December 2009
+  sort_date: "2009-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1035,6 +1142,7 @@
   journal: Kitakyushu, Japan
   volume: Dec. 14-16, 2630-2636.
   date: December 2009
+  sort_date: "2009-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1044,6 +1152,7 @@
   journal: Soaltee Crown Plaza Hotel, Kathmandu, Nepal, Aug. 3-5
   volume: ISBN 978-1-934966-00-6, 151-157.
   date: '2009'
+  sort_date: "2009-01-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1053,6 +1162,7 @@
   journal: Production, and Process of Korean SMEs. Proceedings of the 6th International Conference on Product Lifecycle Management(PLM09), University of Bath, Bath, UK
   volume: July 6-8, 265-276.
   date: July 2009
+  sort_date: "2009-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1062,6 +1172,7 @@
   journal: Milan, Italy
   volume: May 6-10, 159-162.
   date: May 2009
+  sort_date: "2009-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1071,6 +1182,7 @@
   journal: Proceedings of the 19th International DAAAM Symposium, Slovakia
   volume: Oct. 22-25, 895-896.
   date: October 2008
+  sort_date: "2008-10-01"
   badge: Intl. Conf.
   tags:
   - Remanufacturing
@@ -1082,6 +1194,7 @@
   journal: Sustainability and Remanufacturing VI, Sangnam International House, Busan, Korea
   volume: Sep.29-Oct.1, 159-163.
   date: September 2008
+  sort_date: "2008-09-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1091,6 +1204,7 @@
   journal: Cape Town, South Africa
   volume: July 27-31, 253-258.
   date: July 2008
+  sort_date: "2008-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1100,6 +1214,7 @@
   journal: Barcelona, Spain
   volume: June 12-16, 174-177.
   date: June 2008
+  sort_date: "2008-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1109,6 +1224,7 @@
   journal: KINTEX, Gyeonggi-do, Korea
   volume: April 9-11, 58-62.
   date: April 2008
+  sort_date: "2008-04-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1118,6 +1234,7 @@
   journal: KINTEX, Gyeonggi-do, Korea
   volume: April 9-11, 74-77.
   date: April 2008
+  sort_date: "2008-04-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1127,6 +1244,7 @@
   journal: KINTEX, Gyeonggi-do, Korea
   volume: April 9-11, 205-208.
   date: April 2008
+  sort_date: "2008-04-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1136,6 +1254,7 @@
   journal: Alexandria, Egypt
   volume: Oct. 20-23, 954-960.
   date: October 2007
+  sort_date: "2007-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1145,6 +1264,7 @@
   journal: Kuala Lumpur, Malaysia
   volume: Aug. 26-29, 11-19.
   date: August 2007
+  sort_date: "2007-08-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1154,6 +1274,7 @@
   journal: Yanbian University of Science & Technology, Yanbian, Jilin, China
   volume: July 2-5, 38.1-38.8.
   date: July 2007
+  sort_date: "2007-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1163,6 +1284,7 @@
   journal: Proceedings of the 9th International Conference on Enterprise Information Systems(ICEIS), Funchal, Madeira, Portugal
   volume: June 12-16, 198-201.
   date: June 2007
+  sort_date: "2007-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1172,6 +1294,7 @@
   journal: Ischia, Italy
   volume: July 25-28, 391-396.
   date: July 2006
+  sort_date: "2006-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1181,6 +1304,7 @@
   journal: Indian Institute of Science, Bangalore, India
   volume: July 10-12, 1-10.
   date: July 2006
+  sort_date: "2006-07-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1190,6 +1314,7 @@
   journal: Taipei, Taiwan, R.O.C.
   volume: June 20-23, 4567-4577.
   date: June 2006
+  sort_date: "2006-06-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1199,6 +1324,7 @@
   journal: Kuala Lumpur, Malaysia
   volume: Sep. 26-28, 1-13.
   date: September 2005
+  sort_date: "2005-09-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1208,6 +1334,7 @@
   journal: Coventry University, Coventry, UK
   volume: May 24-26, 1082-1087.
   date: May 2005
+  sort_date: "2005-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1217,6 +1344,7 @@
   journal: Coventry University, Coventry, UK
   volume: May 24-26, 932-937.
   date: May 2005
+  sort_date: "2005-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1226,6 +1354,7 @@
   journal: Villa Erba, Cernobbio, Lake Como, Italy
   volume: May 17-19, 1128-1137 (Part 2).
   date: May 2004
+  sort_date: "2004-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1235,6 +1364,7 @@
   journal: F1.8, CIE#535, Ramada Plaza Hotel, Jeju, Korea
   volume: Mar. 25-27, 1-6.
   date: March 2004
+  sort_date: "2004-03-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1244,6 +1374,7 @@
   journal: T4.2, CIE#569, Ramada Plaza Hotel, Jeju, Korea
   volume: Mar. 25-27, 1-6.
   date: March 2004
+  sort_date: "2004-03-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1253,6 +1384,7 @@
   journal: Applications and Practice, Las Vegas, Nevada, USA
   volume: Nov. 10-12, 1034-1039.
   date: November 2003
+  sort_date: "2003-11-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1262,6 +1394,7 @@
   journal: Taipei, Taiwan
   volume: Dec. 18-20, 329-332.
   date: December 2002
+  sort_date: "2002-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1271,6 +1404,7 @@
   journal: Applications and Practice, Busan, Korea
   volume: Oct. 24-26, 506-509.
   date: October 2002
+  sort_date: "2002-10-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1280,6 +1414,7 @@
   journal: Seoul, Korea
   volume: May 13-15, 444-450.
   date: May 2002
+  sort_date: "2002-05-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1289,6 +1424,7 @@
   journal: Las Vegas, USA
   volume: Aug. 5-8, 91-96.
   date: August 2001
+  sort_date: "2001-08-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1298,6 +1434,7 @@
   journal: Las Vegas, USA
   volume: Aug. 5-8, 700-705.
   date: August 2001
+  sort_date: "2001-08-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''
@@ -1307,6 +1444,7 @@
   journal: Hong Kong
   volume: Dec. 20-22, 594-598.
   date: December 2000
+  sort_date: "2000-12-01"
   badge: Intl. Conf.
   tags: []
   project_link: ''

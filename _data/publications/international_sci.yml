@@ -1,8 +1,9 @@
-- title: "Ontology Modeling Using Fractal and Fuzzy Concepts to Optimize Metadata Management"
+﻿- title: "Ontology Modeling Using Fractal and Fuzzy Concepts to Optimize Metadata Management"
   authors: "Siku Kim, Yee Yeng Liau and Kwangyeol Ryu*"
   journal: "Applied Sciences"
   volume: "15(13), 7193"
   date: "June 2025"
+  sort_date: "2025-06-01"
   badge: "SCIE"
   tags: ["Ontology", "Metadata", "Fractal"]
   project_link: "/projects/metadata-management-system/"
@@ -14,6 +15,7 @@
   journal: "International Journal of Computer Integrated Manufacturing"
   volume: "38(7), 977-995"
   date: "August 2024"
+  sort_date: "2024-08-01"
   badge: "SCIE"
   tags: ["HRC", "Manufacturing"]
   project_link: "/projects/s-hrc/"
@@ -25,6 +27,7 @@
   journal: "Journal of Intelligent Manufacturing"
   volume: "35, 3713-3729"
   date: "June 2024"
+  sort_date: "2024-06-01"
   badge: "SCIE"
   tags: ["HRC", "Knowledge Management"]
   project_link: "/projects/s-hrc/"
@@ -36,6 +39,7 @@
   journal: "Applied Sciences"
   volume: "12(10), 5172"
   date: "May 2022"
+  sort_date: "2022-05-01"
   badge: "SCIE"
   tags: ["Smart Manufacturing", "Reconfiguration"]
   project_link: ""
@@ -48,6 +52,7 @@
   journal: "The International Journal of Advanced Manufacturing Technology"
   volume: "119, 7291-7309"
   date: "January 2022"
+  sort_date: "2022-01-01"
   badge: "SCIE"
   tags: ["HRC", "Genetic Algorithm"]
   project_link: "/projects/s-hrc/"
@@ -59,6 +64,7 @@
   journal: "International Journal of Industrial Ergonomics"
   volume: "86, 103229"
   date: "November 2021"
+  sort_date: "2021-11-01"
   badge: "SCIE"
   tags: ["Ergonomics", "Biomechanics"]
   project_link: ""
@@ -70,6 +76,7 @@
   journal: "Sustainability"
   volume: "13(21), 12044"
   date: "October 2021"
+  sort_date: "2021-10-01"
   badge: "SCIE"
   tags: ["HRC", "YOLO", "Sustainability"]
   project_link: "/projects/s-hrc/"
@@ -81,6 +88,7 @@
   journal: "Sustainability"
   volume: "13(17), 9533"
   date: "August 2021"
+  sort_date: "2021-08-01"
   badge: "SCIE"
   tags: ["Green Manufacturing", "BOM"]
   project_link: ""
@@ -92,6 +100,7 @@
   journal: "The International Journal of Advanced Manufacturing Technology"
   volume: "119, 7291-7309"
   date: "January 2021"
+  sort_date: "2021-01-01"
   badge: "SCIE"
   tags: ["Manufacturing", "Process Modeling"]
   project_link: "/projects/smart-injection-molding/"
@@ -103,6 +112,7 @@
   journal: "Applied Sciences"
   volume: "10(22), 8171"
   date: "November 2020"
+  sort_date: "2020-11-01"
   badge: "SCIE"
   tags: ["Deep Learning", "Defect Inspection"]
   project_link: "/projects/smart-injection-molding/"
@@ -114,6 +124,7 @@
   journal: "International Journal of Precision Engineering and Manufacturing-Green Technology"
   volume: "7(3), 755-767"
   date: "May 2020"
+  sort_date: "2020-05-01"
   badge: "SCIE"
   tags: ["Green Manufacturing", "Sustainability"]
   project_link: ""
@@ -125,6 +136,7 @@
   journal: "International Journal of Precision Engineering and Manufacturing-Green Technology"
   volume: "7(3), 609-623"
   date: "May 2020"
+  sort_date: "2020-05-01"
   badge: "SCIE"
   tags: ["HRC", "Virtual Fence"]
   project_link: "/projects/s-hrc/"
@@ -136,6 +148,7 @@
   journal: "Computers & Industrial Engineering"
   volume: "133, 175-185"
   date: "July 2019"
+  sort_date: "2019-07-01"
   badge: "SCIE"
   tags: ["Inventory", "Production Planning"]
   project_link: ""
@@ -147,6 +160,7 @@
   journal: "Transportation Research Part E: Logistics and Transportation Review"
   volume: "104, 17-35"
   date: "August 2017"
+  sort_date: "2017-08-01"
   badge: "SSCI"
   tags: ["Supply Chain", "Warehouse"]
   project_link: ""
@@ -158,6 +172,7 @@
   journal: "Journal of Intelligent Manufacturing"
   volume: "27(2), 375-388"
   date: "April 2016"
+  sort_date: "2016-04-01"
   badge: "SCIE"
   tags: ["Production Scheduling", "Resource Assignment"]
   project_link: ""
@@ -169,6 +184,7 @@
   journal: "Computers and Industrial Engineering"
   volume: "88, 487-500"
   date: "October 2015"
+  sort_date: "2015-10-01"
   badge: "SCIE"
   tags: ["Supply Chain", "Coordination"]
   project_link: ""
@@ -180,6 +196,7 @@
   journal: "International Journal of Production Research"
   volume: "53(16), 4819-4836"
   date: "August 2015"
+  sort_date: "2015-08-01"
   badge: "SCI"
   tags: ["Supply Chain", "Revenue Sharing"]
   project_link: ""
@@ -191,6 +208,7 @@
   journal: "International Journal of Production Research"
   volume: "52(23), 6954-6970"
   date: "December 2014"
+  sort_date: "2014-12-01"
   badge: "SCI"
   tags: ["Productivity", "Automotive"]
   project_link: ""
@@ -202,6 +220,7 @@
   journal: "International Journal of Industrial Engineering: Theory, Applications and Practice"
   volume: "21(6), 396-407"
   date: "November 2014"
+  sort_date: "2014-11-01"
   badge: "SCIE"
   tags: ["Simulation", "TFT-LCD"]
   project_link: ""
@@ -213,6 +232,7 @@
   journal: "International Journal of Advanced Manufacturing Technology"
   volume: "75(1-4), 465-477"
   date: "October 2014"
+  sort_date: "2014-10-01"
   badge: "SCIE"
   tags: ["Cellular Manufacturing", "Genetic Algorithm"]
   project_link: ""
@@ -224,6 +244,7 @@
   journal: "International Journal of Precision Engineering and Manufacturing"
   volume: "15(8), 1709-1716"
   date: "August 2014"
+  sort_date: "2014-08-01"
   badge: "SCIE"
   tags: ["Green Manufacturing", "MES"]
   project_link: ""
@@ -235,6 +256,7 @@
   journal: "International Journal of Precision Engineering and Manufacturing"
   volume: "15(6), 979-987"
   date: "June 2014"
+  sort_date: "2014-06-01"
   badge: "SCIE"
   tags: ["Laser Welding", "ANN"]
   project_link: ""
@@ -246,6 +268,7 @@
   journal: "International Journal of Production Economics"
   volume: "147, Part A, 20-29"
   date: "January 2014"
+  sort_date: "2014-01-01"
   badge: "SCIE"
   tags: ["Supply Chain", "Revenue Sharing"]
   project_link: ""
@@ -257,6 +280,7 @@
   journal: "International Journal of Computer Integrated Manufacturing"
   volume: "26(7), 583-595"
   date: "July 2013"
+  sort_date: "2013-07-01"
   badge: "SCIE"
   tags: ["Ontology", "Virtual Enterprise"]
   project_link: ""
@@ -268,6 +292,7 @@
   journal: "International Journal of Production Economics"
   volume: "143(2), 316-326"
   date: "June 2013"
+  sort_date: "2013-06-01"
   badge: "SCIE"
   tags: ["Fractal", "Supply Chain"]
   project_link: ""
@@ -279,6 +304,7 @@
   journal: "Computers & Industrial Engineering"
   volume: "65(1), 156-165"
   date: "May 2013"
+  sort_date: "2013-05-01"
   badge: "SCIE"
   tags: ["Supply Network", "Flexibility"]
   project_link: ""
@@ -290,6 +316,7 @@
   journal: "International Journal of Computer Integrated Manufacturing"
   volume: "25(1-2), 3-18"
   date: "January-February 2013"
+  sort_date: "2013-01-01"
   badge: "SCIE"
   tags: ["Collaborative Design", "Automotive"]
   project_link: ""
@@ -301,6 +328,7 @@
   journal: "Expert Systems with Applications"
   volume: "39(10), 8736-8743"
   date: "August 2012"
+  sort_date: "2012-08-01"
   badge: "SCIE"
   tags: ["Reinforcement Learning", "Manufacturing"]
   project_link: ""
@@ -312,6 +340,7 @@
   journal: "International Journal of Innovative Computing, Information and Control"
   volume: "8(7B), 5369-5380"
   date: "July 2012"
+  sort_date: "2012-07-01"
   badge: "SCIE"
   tags: ["Process Modeling", "Collaboration"]
   project_link: ""
@@ -323,6 +352,7 @@
   journal: "Computers & Industrial Engineering"
   volume: "62(3), 794-800"
   date: "April 2012"
+  sort_date: "2012-04-01"
   badge: "SCIE"
   tags: ["Collaboration Systems", "Reconfiguration"]
   project_link: ""
@@ -334,6 +364,7 @@
   journal: "International Journal of Precision Engineering and Manufacturing"
   volume: "13(3), 347-356"
   date: "March 2012"
+  sort_date: "2012-03-01"
   badge: "SCIE"
   tags: ["Measurement", "Aerospace"]
   project_link: ""
@@ -345,6 +376,7 @@
   journal: "Flexible Services and Manufacturing Journal"
   volume: "22(3), 183-213"
   date: "December 2010"
+  sort_date: "2010-12-01"
   badge: "SCIE"
   tags: ["Supply Chain", "Trust Model", "Automotive"]
   project_link: ""
@@ -356,6 +388,7 @@
   journal: "European Journal of Operational Research"
   volume: "200(2), 421-438"
   date: "January 2010"
+  sort_date: "2010-01-01"
   badge: "SCIE"
   tags: ["Fuzzy Logic", "Supply Chain"]
   project_link: ""
@@ -367,6 +400,7 @@
   journal: "International Journal of Production Research"
   volume: "45(20), 4771-4791"
   date: "October 2007"
+  sort_date: "2007-10-01"
   badge: "SCI"
   tags: ["Fractal Manufacturing", "Goal Formation"]
   project_link: ""
@@ -378,6 +412,7 @@
   journal: "Advanced Engineering Informatics"
   volume: "21(2), 231-239"
   date: "April 2007"
+  sort_date: "2007-04-01"
   badge: "SCIE"
   tags: ["Process Modeling", "Collaboration"]
   project_link: ""
@@ -389,6 +424,7 @@
   journal: "International Journal of Computers & Industrial Engineering"
   volume: "51(1), 163-173"
   date: "September 2006"
+  sort_date: "2006-09-01"
   badge: "SCIE"
   tags: ["Software Architecture", "Reconfiguration"]
   project_link: ""
@@ -400,6 +436,7 @@
   journal: "International Journal of Production Research"
   volume: "44(15), 3105-3129"
   date: "August 2006"
+  sort_date: "2006-08-01"
   badge: "SCI"
   tags: ["Fractal Manufacturing", "Restructuring"]
   project_link: ""
@@ -411,6 +448,7 @@
   journal: "International Journal of Production Research"
   volume: "44(3), 447-465"
   date: "February 2006"
+  sort_date: "2006-02-01"
   badge: "SCI"
   tags: ["Fractal Manufacturing", "Conflict Resolution"]
   project_link: ""
@@ -422,6 +460,7 @@
   journal: "International Journal of Production Research"
   volume: "42(11), 2207-2225"
   date: "June 2004"
+  sort_date: "2004-06-01"
   badge: "SCI"
   tags: ["Fractal Manufacturing", "Goal Orientation"]
   project_link: ""
@@ -433,6 +472,7 @@
   journal: "Production Planning & Control"
   volume: "14(8), 720-733"
   date: "December 2003"
+  sort_date: "2003-12-01"
   badge: "SCIE"
   tags: ["Supply Chain", "e-Business"]
   project_link: ""
@@ -444,6 +484,7 @@
   journal: "International Journal of Production Research"
   volume: "41(17), 4233-4255"
   date: "November 2003"
+  sort_date: "2003-11-01"
   badge: "SCI"
   tags: ["Agent-based", "Fractal", "Manufacturing"]
   project_link: ""
@@ -455,6 +496,7 @@
   journal: "Computers in Industry"
   volume: "52(2), 161-182"
   date: "October 2003"
+  sort_date: "2003-10-01"
   badge: "SCIE"
   tags: ["Agent Modeling", "Fractal Manufacturing"]
   project_link: ""

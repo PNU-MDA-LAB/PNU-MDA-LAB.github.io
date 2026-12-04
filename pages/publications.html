@@ -32,11 +32,17 @@ description: MDA Lab Research Achievements
 
   <!-- 우측 논문 목록 -->
   <div class="publications-main">
+    {% assign international_sci = site.data.publications.international_sci | sort: 'sort_date' | reverse %}
+    {% assign international_non_sci = site.data.publications.international_non_sci | sort: 'sort_date' | reverse %}
+    {% assign domestic = site.data.publications.domestic | sort: 'sort_date' | reverse %}
+    {% assign international_conferences = site.data.publications.international_conferences | sort: 'sort_date' | reverse %}
+    {% assign domestic_conferences = site.data.publications.domestic_conferences | sort: 'sort_date' | reverse %}
+    {% assign book_chapters = site.data.publications.book_chapters | sort: 'sort_date' | reverse %}
     <!-- International Journal (SCI/SCIE) -->
     <section id="international-sci" class="pub-category-section">
       <h2 class="highlight-text">International Journal (SCI/SCIE)</h2>
       <div class="pub-cards-list">
-        {% for pub in site.data.publications.international_sci %}
+        {% for pub in international_sci %}
         <article class="pub-card-horizontal">
           <div class="pub-card-badge">{{ pub.badge }}</div>
           {% if pub.award and pub.award != "" %}
@@ -90,7 +96,7 @@ description: MDA Lab Research Achievements
     <section id="international-non-sci" class="pub-category-section">
       <h2 class="highlight-text">International Journal (Non-SCI)</h2>
       <div class="pub-cards-list">
-        {% for pub in site.data.publications.international_non_sci %}
+        {% for pub in international_non_sci %}
         <article class="pub-card-horizontal">
           <div class="pub-card-badge">{{ pub.badge }}</div>
           {% if pub.award and pub.award != "" %}
@@ -144,7 +150,7 @@ description: MDA Lab Research Achievements
     <section id="domestic" class="pub-category-section">
       <h2 class="highlight-text">Domestic Journal</h2>
       <div class="pub-cards-list">
-        {% for pub in site.data.publications.domestic %}
+        {% for pub in domestic %}
         <article class="pub-card-horizontal">
           <div class="pub-card-badge">{{ pub.badge }}</div>
           {% if pub.award and pub.award != "" %}
@@ -198,7 +204,7 @@ description: MDA Lab Research Achievements
     <section id="international-conf" class="pub-category-section">
       <h2 class="highlight-text">International Conferences</h2>
       <div class="pub-cards-list">
-        {% for pub in site.data.publications.international_conferences %}
+        {% for pub in international_conferences %}
         <article class="pub-card-horizontal">
           <div class="pub-card-badge">{{ pub.badge }}</div>
           {% if pub.award and pub.award != "" %}
@@ -252,7 +258,7 @@ description: MDA Lab Research Achievements
     <section id="domestic-conf" class="pub-category-section">
       <h2 class="highlight-text">Domestic Conferences</h2>
       <div class="pub-cards-list">
-        {% for pub in site.data.publications.domestic_conferences %}
+        {% for pub in domestic_conferences %}
         <article class="pub-card-horizontal">
           <div class="pub-card-badge">{{ pub.badge }}</div>
           {% if pub.award and pub.award != "" %}
@@ -306,7 +312,7 @@ description: MDA Lab Research Achievements
     <section id="book-chapters" class="pub-category-section">
       <h2 class="highlight-text">Book Chapters</h2>
       <div class="pub-cards-list">
-        {% for pub in site.data.publications.book_chapters %}
+        {% for pub in book_chapters %}
         <article class="pub-card-horizontal">
           <div class="pub-card-badge">{{ pub.badge }}</div>
           {% if pub.award and pub.award != "" %}
